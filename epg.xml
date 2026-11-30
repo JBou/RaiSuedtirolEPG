@@ -4,28 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261129200000 +0100" stop="20261129202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau mit Sport</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261129202000 +0100" stop="20261129204930 +0100" channel="Rai Südtirol">
-    <title>Campus</title>
-    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
-    <desc>In dieser Ausgabe von Campus wird Moritz Ploner vorgestellt. Er hat den Jungforscher-Preis der Euregio 2026 im Rahmen des Forums Alpbach erhalten. 
-
-Der Forscher an der Fakultät für Ingenieurwesen der Freien Universität Bozen hat eine neue Art von Sensoren entwickelt, die unsere Gesundheit überwachen können. Und zwar indem sie unseren Schweiß analysieren. In  Zeiten des Klimawandels spielen Grünflächen auf Dächern eine immer größere Rolle, wenn es zum Beispiel darum geht, darunter liegende Räume zu kühlen. Das Versuchszentrum Laimburg hat verschiedene Arten von Gründächern genauer untersucht. Zahlreiche wissenschaftliche Studien zeigen, dass klassische Musik gut für unser Gehirn ist. Nicht nur bei Erwachsenen, auch bei Kindern steigert sie die Lernfähigkeit. Nun wurde eine spezielle App für Kinder entwickelt, die den Musikunterricht erleichtert. Zu Gast im Studio ist Prof. Thomas Maran, Managementforscher an der Fakultät für Wirtschaftswissenschaften der Freien Universität Bozen. Das gespräch kreist um die Studienfrage: Wie kann man ein Unternehmen erfolgreich aufbauen und führen?</desc>
-  </programme>
-  <programme start="20261129205000 +0100" stop="20261129205400 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Jakob Declara</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261129221000 +0100" stop="20261129223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261130180000 +0100" stop="20261130182800 +0100" channel="Rai Südtirol">
     <title>Zipp TV-Kinderfernsehen</title>
     <sub-title/>
