@@ -4,45 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261130180000 +0100" stop="20261130182800 +0100" channel="Rai Südtirol">
-    <title>Zipp TV-Kinderfernsehen</title>
-    <sub-title/>
-    <desc>Pfotemoderator Stefan besucht Tabea auf ihrem kleinen Hof am Fuße des Schlerns. Bereits als Jugendliche hat sie sogar ihren eigenen kleinen Tierschutzverein &quot;Hilfe für Tiere in Südtirol&quot; gegründet. Auch heute noch nimmt Tabea verletzte Tiere bei sich auf oder rettet sie vor dem Schlachthaus.  
-Anschließend wird Clownfrau Karamela in ein Restaurant eingeladen und ist sofort begeistert vom gemütlichen Ambiente. In der Küche schaut sie den fleißigen Köchinnen über die Schulter. Ein himmlischer Duft erfüllt den Raum, denn die Patissière bereitet gerade Schokoladenpudding zu. An der Bar mixen die Baristas Cocktails und frisch gepresste Säfte. Karamela ist beeindruckt vom perfekten Zusammenspiel der vielen Berufe im Gastgewerbe.</desc>
-  </programme>
-  <programme start="20261130182800 +0100" stop="20261130185800 +0100" channel="Rai Südtirol">
-    <title>Land&amp;Leben</title>
-    <sub-title>Magazin für Landwirtschaft</sub-title>
-    <desc>Weinfässer mit Geschichte: Wie drei Brüder ein traditionelles Handwerk in die Zukunft führen Gin aus den Dolomiten: Wie aus Erfahrung und Natur besondere Destillate entstehen Zwischen Regionalität und Weltmarkt: Wie Südtirols Gastronomie mit Lebensmitteln versorgt wird.
-In Sigmundskron bei Bozen fertigt die Fassbinderei Mittelberger seit über 60 Jahren hochwertige Holzfässer für den internationalen Markt. Traditionelles Handwerk trifft dabei auf neue Ideen und spezielle Kundenwünsche. Seit 1999 entsteht in der Manufaktur Zu Plun in Kastelruth ein besonderer Gin mit viel Liebe zum Handwerk. Was einst als Leidenschaft von Florian Rabanser Senior begann, wird heute von seinen Söhnen Florian und Paul weitergeführt, mit Gespür für besondere Zutaten, Qualität und außergewöhnliche Aromen. Knapp 40 Millionen Nächtigungen jährlich bedeuten einen enormen Bedarf an Lebensmitteln und davon stammt ein guter Teil aus dem Ausland. Doch wie viel Regionalität lässt sich in der Gastronomie tatsächlich auf den Teller bringen? Land&amp;Leben schaut hinter die Kulissen einer Brennerei, einer Fassbinderei und eines Gastronomie-Großhändlers.</desc>
-  </programme>
-  <programme start="20261130200000 +0100" stop="20261130202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261130202000 +0100" stop="20261130205033 +0100" channel="Rai Südtirol">
-    <title>Esther Mitterstieler</title>
-    <sub-title>Von Südtirol an die Spitze des ORF Tirol</sub-title>
-    <desc>Was treibt sie an, wie führt sie ihre Mitarbeiter:innen  und welche Bedeutung hat der Journalismus für sie in einer sich wandelnden Medienwelt? Ein Porträt von Audrey Schwarz. 
-
-Sie ist die erste Frau und die erste Südtirolerin an der Spitze des ORF-Landesstudios Tirol: Esther Mitterstieler. Seit 2022 leitet die erfahrene Journalistin den öffentlich-rechtlichen Sender in Innsbruck. Ihr Weg dorthin führt durch namhafte Zeitungsredaktionen, Fernsehstudios und Chefredaktionen. Eine Karriere, geprägt von journalistischer Leidenschaft, klaren Überzeugungen und dem Mut, neue Wege zu gehen. Doch wer ist die Frau hinter der erfolgreichen Medienmanagerin? Filmemacherin Audrey Schwarz begleitet Esther Mitterstieler durch ihren beruflichen Alltag in Innsbruck und auf einer Reise zurück zu ihren Südtiroler Wurzeln, nach Völs am Schlern, wo Esther Mitterstieler aufgewachsen ist und bis heute einen wichtigen Rückzugsort findet.</desc>
-  </programme>
-  <programme start="20261130205100 +0100" stop="20261130213910 +0100" channel="Rai Südtirol">
-    <title>25 Jahre Transart</title>
-    <sub-title>Im Raum des Möglichen</sub-title>
-    <desc>Der Dokumentarfilm von Angelika König und Marina Baldo zeichnet die 25-jährige Entwicklung des zeitgenössischen Kulturfestivals internationaler Prägung in Bozen/Südtirol nach. Es ist von Beginn an bekannt für das Bespielen ungewöhnlicher Orte, das Überraschen mit unerwarteten Klängen und für das Schaffen ungewohnter Kulturerlebnisse. Das Statement ist klar: Kultur nimmt Stellung zu gesellschaftspolitischen Herausforderungen, Kultur setzt in Bewegung. Welche Impulse konnte das Kulturfestival in der Stadt Bozen und darüber hinaussetzen?</desc>
-  </programme>
-  <programme start="20261130213900 +0100" stop="20261130215910 +0100" channel="Rai Südtirol">
-    <title>Berwelt Spuren</title>
-    <sub-title>Pferdetrekking</sub-title>
-    <desc>Drei Tage unterwegs im Sattel: Von Steinegg gehts über den Karerpass bis ins Fassatal und hinauf zum Antermoiasee. Dabei ist Selbstversorgung angesagt, vom Kochen auf Feuer bis hin zur Übernachtung auf abgelegenen Almhütten. </desc>
-  </programme>
-  <programme start="20261130221000 +0100" stop="20261130223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261201200000 +0100" stop="20261201202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
