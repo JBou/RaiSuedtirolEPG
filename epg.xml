@@ -4,45 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261201200000 +0100" stop="20261201202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261201202000 +0100" stop="20261201203500 +0100" channel="Rai Südtirol">
-    <title>Pro &amp; Contra</title>
-    <sub-title>Diskussionssendung</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20261201203500 +0100" stop="20261201204930 +0100" channel="Rai Südtirol">
-    <title>SportZeit</title>
-    <sub-title/>
-    <desc>Ist zu Gast beim Hockeyderby zwischen Bruneck und Bozen, außerdem beim Training der Kunstbahnrodler in Igls. Moderation: Laura Moroder 
-
-Das Hockeyderby zwischen Bruneck und Bozen bringt schon seit Jahrzehnten die Fan-Gemüter zum Kochen. Und auch hinter den Kulissen der Eisfläche läuft die Organisationsmaschinerie heiß, denn Tausende von Zuschauern wollen dabei sein. So auch Ende November in der Intercable-Arena im Pusterer Hauptort. Die SportZeit hat sich das angeschaut und natürlich auch das Spiel. 
-Eis spielt auch bei den Kunstbahnrodlern eine wichtige Rolle. In Igls bei Innsbruck trainiert derzeit die italienische Nationalmannschaft, die ausschließlicießlich aus Südtiroler Athleten besteht. Darunter die Olympiahelden von Cortina, die sich gezielt auf die Rodel-WM Anfang Februar eben in Igls vorbereiten - wieder voll motiviert.  
-Kompaktnachrichten und Sporttermine runden das Sportangebot in dieser Woche ab.</desc>
-  </programme>
-  <programme start="20261201221000 +0100" stop="20261201223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261202200000 +0100" stop="20261202202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261202202000 +0100" stop="20261202204930 +0100" channel="Rai Südtirol">
-    <title>Trend</title>
-    <sub-title>Das Wirtschaftsmagazin</sub-title>
-    <desc>Wie entstehen Handschuhe made in Südtirol? Wie legen junge Menschen ihr Geld an? Was bringt die vereinfachte Steuerregelung den Selbständigen - und der Wirtschaft?   
-
-Ein Bozner Unternehmen hat über viele Jahre eine starke Marktposition in einer Nische aufgebaut. Das Beispiel der Firma Reusch, die auf Handschuhe für den Wintersport spezialisiert ist, zeigt, wie Unternehmen im internationalen Sportartikelsektor heute organisiert sind. 
-Die Fachmesse Interpoma ist auch ein Schaufenster der vielen Südtiroler Maschinen- und Anlagenbauer, die zu einem bedeutenden Sektor gewachsen sind, so wie Fruitmac.  
-Junge Menschen interessieren sich heute für Geldanlage und Finanzprodukte. Sie informieren sich meist über Social Media und YouTube. Manche legen kleine Beträge an und manche Finanzinstitute richten ihre Angebote an junge Leute aus. Aber was sagen Expert:innen aus dem Finanzbereich über die Chancen und Risiken?  
-Außerdem geht es um das &quot;regime forfettario&quot;, eine vereinfachte Steuerregelung für Selbstständige und kleine Unternehmen. Wie die Regelung funktioniert und welche Folgen die Steuerregelung für die Südtiroler Unternehmenslandschaft haben kann, ist Thema in Trend. Denn niedrige Steuern fördern nicht automatisch die Wirtschaft, sagen Fachleute.</desc>
-  </programme>
   <programme start="20261202221000 +0100" stop="20261202223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
