@@ -4,29 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261202221000 +0100" stop="20261202223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261203200000 +0100" stop="20261203202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261203202000 +0100" stop="20261203204930 +0100" channel="Rai Südtirol">
-    <title>Südtirol Magazin</title>
-    <sub-title>Philosophieren wir noch?</sub-title>
-    <desc>Philosophieren wir noch? Oder hat der schnelle Klick unser tiefes Denken verdrängt? Im Zeitalter von künstlicher Intelligenz und Social-Media droht die Kunst der echten Vergewisserung verloren zu gehen.  
-
-Wir gehen der Frage nach, ob wir das Selber Denken verlernt haben - und warum Philosophie heute dringender gebraucht wird, denn je. Zu Gast ist der Professor für Philosophie an der Freien Universität Bozen, Ralf Lüfter.  
-In der Reihe &quot;Wiedersehen&quot; zeigen wir einen Ausschnitt aus dem Film „Pilgerwege und Gasthausnamen“ und in der Rubrik &quot;Unser Gedächtnis&quot; Bilder aus dem Tagesschau Archiv von Rai Südtirol aus dem Jahr 1976. Es moderiert Karin Gschnitzer.</desc>
-  </programme>
-  <programme start="20261203221000 +0100" stop="20261203223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261204175900 +0100" stop="20261204182830 +0100" channel="Rai Südtirol">
     <title>Südtirol Magazin</title>
     <sub-title>Philosophieren wir noch?</sub-title>
@@ -122,6 +99,186 @@ Der musikalische Tausendsassa stand über sieben Jahre mit den Alpen Yuppies auf
     <desc/>
   </programme>
   <programme start="20261206221000 +0100" stop="20261206223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261207180000 +0100" stop="20261207182800 +0100" channel="Rai Südtirol">
+    <title>Zipp TV-Kinderfernsehen</title>
+    <sub-title>Rettungshubschrauber</sub-title>
+    <desc>Immer wenn der Rettungshubschrauber der Landesflugrettung am Himmel zu hören ist, schaut Zipp-Reporter Manuel gespannt nach oben. Der &quot;orange Vogel&quot; fasziniert ihn so sehr, dass er sich auf den Weg zu dessen &quot;Nest&quot; macht: zur Zentrale der Flugrettung Südtirol &quot;Heli&quot; in Bozen. Dort trifft er Flugretter Hannes, der Manuel mit auf eine spannende Entdeckungsreise nimmt. Manuel darf sogar auf dem Pilotensitz Platz nehmen und sich auf einer Metalltrage in den Bauch des Helikopters schieben lassen. 
+Anschließend wird es vorweihnachtlich: Hanna und Köchin Martina backen drei Keksvarianten aus einem einzigen Grundteig. Und zum Abschluss besuchen die Zipp-Reporter den gemütlichen Tearna Advent in Terenten.</desc>
+  </programme>
+  <programme start="20261207182800 +0100" stop="20261207185730 +0100" channel="Rai Südtirol">
+    <title>Campus</title>
+    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
+    <desc>In dieser Ausgabe von Campus wird Moritz Ploner vorgestellt. Er hat den Jungforscher-Preis der Euregio 2026 im Rahmen des Forums Alpbach erhalten. Der Forscher an der Fakultät für Ingenieurwesen der Freien Universität Bozen hat eine neue Art von Sensoren entwickelt, die unsere Gesundheit überwachen können. Und zwar indem sie unseren Schweiß analysieren. In  Zeiten des Klimawandels spielen Grünflächen auf Dächern eine immer größere Rolle, wenn es zum Beispiel darum geht, darunter liegende Räume zu kühlen. Das Versuchszentrum Laimburg hat verschiedene Arten von Gründächern genauer untersucht. Zahlreiche wissenschaftliche Studien zeigen, dass klassische Musik gut für unser Gehirn ist. Nicht nur bei Erwachsenen, auch bei Kindern steigert sie die Lernfähigkeit. Nun wurde eine spezielle App für Kinder entwickelt, die den Musikunterricht erleichtert. Zu Gast im Studio ist Prof. Thomas Maran, Managementforscher an der Fakultät für Wirtschaftswissenschaften der Freien Universität Bozen. Das gespräch kreist um die Studienfrage: Wie kann man ein Unternehmen erfolgreich aufbauen und führen?</desc>
+  </programme>
+  <programme start="20261207200000 +0100" stop="20261207202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261207202000 +0100" stop="20261207212850 +0100" channel="Rai Südtirol">
+    <title>Am Runden Tisch</title>
+    <sub-title>Diskussionssendung</sub-title>
+    <desc>Brisante Themen und spannende Fragen aus Politik, Wirtschaft und Kultur in der Diskussionssendung &quot;Am Runden Tisch&quot;. Ansichten, Kontroversen und Gespräche live imFernsehen von Rai Südtirol. Moderation: Christian Bassani.</desc>
+  </programme>
+  <programme start="20261207212900 +0100" stop="20261207215840 +0100" channel="Rai Südtirol">
+    <title>Minet</title>
+    <sub-title>Das Minderheitenmagazin</sub-title>
+    <desc>Vertretungen der vier autochthonen nationalen Minderheiten Deutschlands über zukunftsweisende Projekte: der Schutz der kulturellen und sprachlichen Vielfalt sowie die Weiterentwicklung der gemeinsamen Jugendarbeit. Das Treffen unterstrich die Bedeutung des interkulturellen Dialogs für den Erhalt des regionalen Erbes. Mit der Neuauflage der historischen Triester Zeitung lebt die deutschsprachige Publizistik in der Adriatischen Hafenstadt wieder auf. Ein sichtbares Zeichen für den grenzüberschreitenden kulturellen Austausch in der Region. 
+In der Reihe &quot;Tribal Voices&quot; erzählt Tilak der Jenu Kuruba aus Indien über die Rückkehr seiner Familie in den Nagarhole Urwald nach der Vertreibung vor 40 Jahren. Es moderiert Christina Khuen.</desc>
+  </programme>
+  <programme start="20261207221000 +0100" stop="20261207223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261208200000 +0100" stop="20261208202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261208202000 +0100" stop="20261208203529 +0100" channel="Rai Südtirol">
+    <title>Einladung ins Museum</title>
+    <sub-title>Volkskundemuseum Dietenheim</sub-title>
+    <desc>Das Landesmuseum für Volkskunde bei Bruneck erzählt vom Leben am Land in früherer Zeit: Wie lebten wohlhabende Familien? Wie sah der Alltag der Bauern und  Tagelöhner aus? 
+
+Der Rundgang beginnt in der repräsentativen Residenz aus der Barockzeit und führt dann in das weitläufige Freilichtmuseum, in dem zahlreiche originale Bauernhöfe aus verschiedenen Tälern Südtirols wieder errichtet wurden. Wohnhäuser, Ställe und Scheunen zeugen von der Vielfalt der bäuerlichen Architektur und widerspiegeln das Leben und Arbeiten der Menschen in den verschiedenen Teilen Südtirols. Es ist eine Reise durch eine längst vergangene Welt. Ein Film von Roberto Condotta.</desc>
+  </programme>
+  <programme start="20261208203500 +0100" stop="20261208204930 +0100" channel="Rai Südtirol">
+    <title>SportZeit</title>
+    <sub-title/>
+    <desc>Curling ist eine typisch olympische Sportart, die dort einen Zuschauerhype erfährt, danach jedoch im Interesse wieder absackt. Dabei verlangt das Spiel mit den Steinen auf dem Eis eine physische, vor allem aber eine psychische Höchstleistung von den Athleten. Südtirol rüstet in diesem Sinne auf - mit dem Verein Curling Südtirol will man hoch hinaus.  
+Die jährliche Sportvisite müssen auch die Curler machen. Was bringt diese Untersuchung den Sportlern, welche Instrumente stehen den Medizinern zur Verfügung und warum ist diese Bescheinigung in Italien verpflichtend? Fragen, auf die unsere SportZeit die Antworten liefert.</desc>
+  </programme>
+  <programme start="20261208221000 +0100" stop="20261208223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261209200000 +0100" stop="20261209202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261209202000 +0100" stop="20261209204930 +0100" channel="Rai Südtirol">
+    <title>Pluspunkt</title>
+    <sub-title>Magazin für Verbraucherthemen, Wirtschaft und Soziales</sub-title>
+    <desc>Maßnahmen bei Mobbing am Arbeitsplatz und unter Jugendlichen. Weihnachtsschmuck unter der Lupe. Das Auto winterfit machen. 
+
+Wenn Kolleg:innen jemanden immer wieder ausgrenzen, vor anderen herabsetzen oder gezielt schlechtmachen, kann daraus Mobbing werden. Doch woran erkennt man Mobbing und was können Betroffene tun? Die Gleichstellungsrätin erklärt verschiedene Formen von Mobbing und schildert, wie sie vorgeht, wenn sich Betroffene an sie wenden. Tony Tschenett vom ASGB bringt die Sicht der Gewerkschaft ein.  
+Wir schauen auch über den Arbeitsplatz hinaus und besuchen den Jugendtreff Partschins, der seit Jahresbeginn mit einer Aktion auf Mobbing unter Jugendlichen aufmerksam macht. 
+Weihnachtsschmuck, Kerzen oder lokale Spezialitäten - auf dem Christkindlmarkt ist die Auswahl groß. Doch woran erkennt man, ob ein Produkt gut verarbeitet ist und ob es tatsächlich aus der Gegend stammt?  
+Und wir machen das Auto winterfit. Wie schützt man den Unterboden vor Streusalz und Rost? Welche Kontrollen kann man selbst erledigen und worauf kommt es im Winter beim Benziner- und beim Elektroauto an?</desc>
+  </programme>
+  <programme start="20261209221000 +0100" stop="20261209223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261210200000 +0100" stop="20261210202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261210202000 +0100" stop="20261210204930 +0100" channel="Rai Südtirol">
+    <title>Südtirol Magazin</title>
+    <sub-title>Advent und Weihnachten </sub-title>
+    <desc>Eine besinnliche Zeit bei Kerzenschein und Weihnachtsgeschichten. Und viele erinnern sich zurück an die eigene Kindheit. Es moderiert Karin Gschnitzer.         
+
+Auf dem selbst gebundenen Adventskranz aus duftenden Fichtenzweigen brennt die zweite Kerze, der Duft von selbstgebackenen Keksen erfüllt das ganze Haus. Jeden Morgen wird ein Türchen am Adventskalender geöffnet und verkürzt das Warten auf das große Fest. Erinnert Sie das an Ihre Kindheit? Das Südtirol Magazin macht sich auf die Suche nach alten Traditionen in der Adventszeit.  
+In der Reihe &quot;Wiedersehen&quot; zeigen wir einen Ausschnitt aus dem Film &quot;Weihnachten im Anflug&quot; und in der Rubrik &quot;Unser Gedächtnis&quot; zeigen wir Bilder aus dem Amt für Film und Medien über das Peter Mayr Denkmal.</desc>
+  </programme>
+  <programme start="20261210221000 +0100" stop="20261210223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261211175900 +0100" stop="20261211182830 +0100" channel="Rai Südtirol">
+    <title>Südtirol Magazin</title>
+    <sub-title>Advent und Weihnachten </sub-title>
+    <desc>Eine besinnliche Zeit bei Kerzenschein und Weihnachtsgeschichten. Und viele erinnern sich zurück an die eigene Kindheit. Es moderiert Karin Gschnitzer.         
+Auf dem selbst gebundenen Adventskranz aus duftenden Fichtenzweigen brennt die zweite Kerze, der Duft von selbstgebackenen Keksen erfüllt das ganze Haus. Jeden Morgen wird ein Türchen am Adventskalender geöffnet und verkürzt das Warten auf das große Fest. Erinnert Sie das an Ihre Kindheit? Das Südtirol Magazin macht sich auf die Suche nach alten Traditionen in der Adventszeit.  
+In der Reihe &quot;Wiedersehen&quot; zeigen wir einen Ausschnitt aus dem Film &quot;Weihnachten im Anflug&quot; und in der Rubrik &quot;Unser Gedächtnis&quot; zeigen wir Bilder aus dem Amt für Film und Medien über das Peter Mayr Denkmal.</desc>
+  </programme>
+  <programme start="20261211182900 +0100" stop="20261211184330 +0100" channel="Rai Südtirol">
+    <title>SportZeit</title>
+    <sub-title/>
+    <desc>Curling ist eine typisch olympische Sportart, die dort einen Zuschauerhype erfährt, danach jedoch im Interesse wieder absackt. Dabei verlangt das Spiel mit den Steinen auf dem Eis eine physische, vor allem aber eine psychische Höchstleistung von den Athleten. Südtirol rüstet in diesem Sinne auf - mit dem Verein Curling Südtirol will man hoch hinaus. Die jährliche Sportvisite müssen auch die Curler machen. Was bringt diese Untersuchung den Sportlern, welche Instrumente stehen den Medizinern zur Verfügung und warum ist diese Bescheinigung in Italien verpflichtend? Fragen, auf die unsere SportZeit die Antworten liefert.</desc>
+  </programme>
+  <programme start="20261211184300 +0100" stop="20261211185845 +0100" channel="Rai Südtirol">
+    <title>Bergwelt Spuren</title>
+    <sub-title>Hundestaffel</sub-title>
+    <desc>Wie die Bergrettung Lawinenhunde auf die Personensuche im Schnee vorbereitet.</desc>
+  </programme>
+  <programme start="20261211200000 +0100" stop="20261211202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261211202000 +0100" stop="20261211210430 +0100" channel="Rai Südtirol">
+    <title>Lebenslinien</title>
+    <sub-title>70 Jahre Südtiroler Kinderdorf </sub-title>
+    <desc>Was hilft, wenn die Kleinfamilie unter Druck kommt? Seit 70 Jahren nimmt das Südtiroler Kinderdorf Kinder und Jugendliche auf. Dazu ein filmisches Porträt von Angelika König. 
+
+Die Filmemacherin zeichnet die Entwicklung nach, von der Kinderdorfmutter zum Team aus Erziehern und Therapeutinnen, von der Ersatzfamilie zum Prinzip der Prävention. Es gab große Veränderungen, die den politischen, wirtschaftlichen und sozialen Umwälzungen der Südtiroler Gesellschaft folgten. Die Formen des Zusammenlebens und der Zusammenarbeit haben sich weiterentwickelt, ebenso wie die pädagogischen Leitlinien aus den Gründerjahren. Zu Wort kommen Wegbegleiter:innen , ehemalige Dorfbewohner:innen und Jugendliche von heute kommen und bezeugen die Wichtigkeit dieser Sozialgenossenschaft.</desc>
+  </programme>
+  <programme start="20261211210500 +0100" stop="20261211214549 +0100" channel="Rai Südtirol">
+    <title>Vom Dorfladen zur digitalen Welt</title>
+    <sub-title>Südtirols Handel im Wandel der Zeit</sub-title>
+    <desc>Wie haben Handel und Dienstleistung Südtirol geprägt und wie haben sie sich über die
+Jahrzehnte verändert? Der Film von Markus Frings und Audrey Schwarz erzählt von Pioniergeist,
+Wandel und Menschen, die unser Land wirtschaftlich und gesellschaftlich mitgestaltet haben. Vom kleinen Dorfladen bis zur digitalen Welt entsteht ein lebendiges Porträt einer vielseitigen Branche, die alle Wirtschaftsbereiche beeinflusst und vor großen Herausforderungen steht.</desc>
+  </programme>
+  <programme start="20261211214600 +0100" stop="20261211215901 +0100" channel="Rai Südtirol">
+    <title>Pfote</title>
+    <sub-title>Hochlandrind Flora</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20261211221000 +0100" stop="20261211223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261212180000 +0100" stop="20261212182930 +0100" channel="Rai Südtirol">
+    <title>Trend</title>
+    <sub-title>Das Wirtschaftsmagazin</sub-title>
+    <desc>Wie entstehen Handschuhe made in Südtirol? Wie legen junge Menschen ihr Geld an? Was bringt die vereinfachte Steuerregelung den Selbständigen - und der Wirtschaft?   
+Ein Bozner Unternehmen hat über viele Jahre eine starke Marktposition in einer Nische aufgebaut. Das Beispiel der Firma Reusch, die auf Handschuhe für den Wintersport spezialisiert ist, zeigt, wie Unternehmen im internationalen Sportartikelsektor heute organisiert sind. 
+Die Fachmesse Interpoma ist auch ein Schaufenster der vielen Südtiroler Maschinen- und Anlagenbauer, die zu einem bedeutenden Sektor gewachsen sind, so wie Fruitmac.  
+Junge Menschen interessieren sich heute für Geldanlage und Finanzprodukte. Sie informieren sich meist über Social Media und YouTube. Manche legen kleine Beträge an und manche Finanzinstitute richten ihre Angebote an junge Leute aus. Aber was sagen Expert:innen aus dem Finanzbereich über die Chancen und Risiken?  
+Außerdem geht es um das &quot;regime forfettario&quot;, eine vereinfachte Steuerregelung für Selbstständige und kleine Unternehmen. Wie die Regelung funktioniert und welche Folgen die Steuerregelung für die Südtiroler Unternehmenslandschaft haben kann, ist Thema in Trend. Denn niedrige Steuern fördern nicht automatisch die Wirtschaft, sagen Fachleute.</desc>
+  </programme>
+  <programme start="20261212182900 +0100" stop="20261212185830 +0100" channel="Rai Südtirol">
+    <title>Pluspunkt</title>
+    <sub-title>Magazin für Verbraucherthemen, Wirtschaft und Soziales</sub-title>
+    <desc>Maßnahmen bei Mobbing am Arbeitsplatz und unter Jugendlichen. Weihnachtsschmuck unter der Lupe. Das Auto winterfit machen. Wenn Kolleg:innen jemanden immer wieder ausgrenzen, vor anderen herabsetzen oder gezielt schlechtmachen, kann daraus Mobbing werden. Doch woran erkennt man Mobbing und was können Betroffene tun? Die Gleichstellungsrätin erklärt verschiedene Formen von Mobbing und schildert, wie sie vorgeht, wenn sich Betroffene an sie wenden. Tony Tschenett vom ASGB bringt die Sicht der Gewerkschaft ein.  
+Wir schauen auch über den Arbeitsplatz hinaus und besuchen den Jugendtreff Partschins, der seit Jahresbeginn mit einer Aktion auf Mobbing unter Jugendlichen aufmerksam macht. 
+Weihnachtsschmuck, Kerzen oder lokale Spezialitäten - auf dem Christkindlmarkt ist die Auswahl groß. Doch woran erkennt man, ob ein Produkt gut verarbeitet ist und ob es tatsächlich aus der Gegend stammt?  
+Und wir machen das Auto winterfit. Wie schützt man den Unterboden vor Streusalz und Rost? Welche Kontrollen kann man selbst erledigen und worauf kommt es im Winter beim Benziner- und beim Elektroauto an?</desc>
+  </programme>
+  <programme start="20261212200000 +0100" stop="20261212202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261212202000 +0100" stop="20261212202400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Alfred E. Mair</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261212202400 +0100" stop="20261212205405 +0100" channel="Rai Südtirol">
+    <title>Sagenhafter Advent im Tauferer Ahrntal</title>
+    <sub-title/>
+    <desc>Besinnliche Adventmusik an wunderschönen Orten, alte Geschichten und verschneite Landschaften. Ein Film von Lisa Hintner und Rudy Kaneider. 
+
+Wir besuchen das tief verschneite Heilig-Geist-Kirchlein am Talschluss bei Kasern. Die Familienmusik Huber aus Luttach besingt dort die besinnliche Adventszeit. 
+Der Weißnbachl-Bauer in St. Johann sitzt an den Winterabenden gern am warmen Ofen und erinnert sich zurück an früher.  
+Beim Waldlechnhof in Steinhaus schleicht an kalten Winternächten das Wild bis ins Tal herunter, sucht nach Futter und findet meistens eine kleine Bescherung: Wenn es um die Wildtierfütterung geht, helfen die Bauern und Jäger des Ahrntals alle zusammen.</desc>
+  </programme>
+  <programme start="20261212221000 +0100" stop="20261212223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
