@@ -4,35 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261205175900 +0100" stop="20261205185830 +0100" channel="Rai Südtirol">
-    <title>Erlebnis Südtirol</title>
-    <sub-title>Unterwegs im Land</sub-title>
-    <desc>Diesmal geht es musikalisch zu, von Schlagersongs, über Swingtänze bis hin zu afrikanischen Rhythmen. Aber auch Stricknadeln und Pfeil und Bogen werden getestet. Karin Duregger ist unterwegs auf der Suche nach Menschen, die gemeinsam Freude erleben. Sie spannt den Bogen beim Bogenschießverein, greift zu den Nadeln im Strickcafé und trifft einen Chor, der in Seniorenheimen singt. Beim freien afrikanischen Tanz lässt sie selbst den Beinen freien Lauf. Auch Magdalena Oberstaller begibt sich in die bunte Welt der Rhythmen: Sie trifft einen Schlagzeuger und Lehrer, eine DJane und hilft beim Bau einer Trommel mit, sie schaut einem Dirigenten über die Schulter und vor allem lernt sie viele neue Tanzstile kennen - und auch sie übt selbst einige Tanzschritte ein.  
-Eine Reportage über Orte, an denen niemand allein bleibt, und über die Frage, was Menschen zusammenbringt.</desc>
-  </programme>
-  <programme start="20261205200000 +0100" stop="20261205202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261205202000 +0100" stop="20261205202400 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Manuela Unterthiner</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261205202400 +0100" stop="20261205210200 +0100" channel="Rai Südtirol">
-    <title>Momentum</title>
-    <sub-title>Ein zweites Leben für Günther Folie Righi</sub-title>
-    <desc>Der Passeirer hatte von klein auf mit Herzproblemen zu kämpfen, doch Aufgeben war für ihn nie eine Option. Günther Folie Righi im Porträt. 
-
-Als Kind wurde ihm gesagt, dass er seinen 18. Geburtstag möglicherweise nicht erleben würde. Heute ist Günther Folie Righi aus dem Passeiertal 54 Jahre alt. Hinter ihm liegen schwere Schicksalsschläge, zahlreiche Herzoperationen und schließlich eine Herztransplantation im Jahr 2016. Doch Günthers Geschichte handelt nicht nur von Krankheit und Überleben. Sie erzählt von Lebensmut, von Menschen, die ihn auf seinem Weg begleitet haben, und von der Freude, das Leben neu entdecken zu dürfen. 
-In der neuen Folge der Dokumentarreihe &quot;Momentum&quot; begleitet Thomas Vonmetz einen Mann, der trotz aller Rückschläge nie aufgegeben hat und heute sagt: &quot;Aufgeben tut nur die Post.&quot;</desc>
-  </programme>
-  <programme start="20261205221000 +0100" stop="20261205223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261206200000 +0100" stop="20261206202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau mit Sport</title>
     <sub-title/>
