@@ -4,38 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261207180000 +0100" stop="20261207182800 +0100" channel="Rai Südtirol">
-    <title>Zipp TV-Kinderfernsehen</title>
-    <sub-title>Rettungshubschrauber</sub-title>
-    <desc>Immer wenn der Rettungshubschrauber der Landesflugrettung am Himmel zu hören ist, schaut Zipp-Reporter Manuel gespannt nach oben. Der &quot;orange Vogel&quot; fasziniert ihn so sehr, dass er sich auf den Weg zu dessen &quot;Nest&quot; macht: zur Zentrale der Flugrettung Südtirol &quot;Heli&quot; in Bozen. Dort trifft er Flugretter Hannes, der Manuel mit auf eine spannende Entdeckungsreise nimmt. Manuel darf sogar auf dem Pilotensitz Platz nehmen und sich auf einer Metalltrage in den Bauch des Helikopters schieben lassen. 
-Anschließend wird es vorweihnachtlich: Hanna und Köchin Martina backen drei Keksvarianten aus einem einzigen Grundteig. Und zum Abschluss besuchen die Zipp-Reporter den gemütlichen Tearna Advent in Terenten.</desc>
-  </programme>
-  <programme start="20261207182800 +0100" stop="20261207185730 +0100" channel="Rai Südtirol">
-    <title>Campus</title>
-    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
-    <desc>In dieser Ausgabe von Campus wird Moritz Ploner vorgestellt. Er hat den Jungforscher-Preis der Euregio 2026 im Rahmen des Forums Alpbach erhalten. Der Forscher an der Fakultät für Ingenieurwesen der Freien Universität Bozen hat eine neue Art von Sensoren entwickelt, die unsere Gesundheit überwachen können. Und zwar indem sie unseren Schweiß analysieren. In  Zeiten des Klimawandels spielen Grünflächen auf Dächern eine immer größere Rolle, wenn es zum Beispiel darum geht, darunter liegende Räume zu kühlen. Das Versuchszentrum Laimburg hat verschiedene Arten von Gründächern genauer untersucht. Zahlreiche wissenschaftliche Studien zeigen, dass klassische Musik gut für unser Gehirn ist. Nicht nur bei Erwachsenen, auch bei Kindern steigert sie die Lernfähigkeit. Nun wurde eine spezielle App für Kinder entwickelt, die den Musikunterricht erleichtert. Zu Gast im Studio ist Prof. Thomas Maran, Managementforscher an der Fakultät für Wirtschaftswissenschaften der Freien Universität Bozen. Das gespräch kreist um die Studienfrage: Wie kann man ein Unternehmen erfolgreich aufbauen und führen?</desc>
-  </programme>
-  <programme start="20261207200000 +0100" stop="20261207202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261207202000 +0100" stop="20261207212850 +0100" channel="Rai Südtirol">
-    <title>Am Runden Tisch</title>
-    <sub-title>Diskussionssendung</sub-title>
-    <desc>Brisante Themen und spannende Fragen aus Politik, Wirtschaft und Kultur in der Diskussionssendung &quot;Am Runden Tisch&quot;. Ansichten, Kontroversen und Gespräche live imFernsehen von Rai Südtirol. Moderation: Christian Bassani.</desc>
-  </programme>
-  <programme start="20261207212900 +0100" stop="20261207215840 +0100" channel="Rai Südtirol">
-    <title>Minet</title>
-    <sub-title>Das Minderheitenmagazin</sub-title>
-    <desc>Vertretungen der vier autochthonen nationalen Minderheiten Deutschlands über zukunftsweisende Projekte: der Schutz der kulturellen und sprachlichen Vielfalt sowie die Weiterentwicklung der gemeinsamen Jugendarbeit. Das Treffen unterstrich die Bedeutung des interkulturellen Dialogs für den Erhalt des regionalen Erbes. Mit der Neuauflage der historischen Triester Zeitung lebt die deutschsprachige Publizistik in der Adriatischen Hafenstadt wieder auf. Ein sichtbares Zeichen für den grenzüberschreitenden kulturellen Austausch in der Region. 
-In der Reihe &quot;Tribal Voices&quot; erzählt Tilak der Jenu Kuruba aus Indien über die Rückkehr seiner Familie in den Nagarhole Urwald nach der Vertreibung vor 40 Jahren. Es moderiert Christina Khuen.</desc>
-  </programme>
-  <programme start="20261207221000 +0100" stop="20261207223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261208200000 +0100" stop="20261208202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
