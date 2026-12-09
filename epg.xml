@@ -4,29 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261208200000 +0100" stop="20261208202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261208202000 +0100" stop="20261208203529 +0100" channel="Rai Südtirol">
-    <title>Einladung ins Museum</title>
-    <sub-title>Volkskundemuseum Dietenheim</sub-title>
-    <desc>Das Landesmuseum für Volkskunde bei Bruneck erzählt vom Leben am Land in früherer Zeit: Wie lebten wohlhabende Familien? Wie sah der Alltag der Bauern und  Tagelöhner aus? 
-
-Der Rundgang beginnt in der repräsentativen Residenz aus der Barockzeit und führt dann in das weitläufige Freilichtmuseum, in dem zahlreiche originale Bauernhöfe aus verschiedenen Tälern Südtirols wieder errichtet wurden. Wohnhäuser, Ställe und Scheunen zeugen von der Vielfalt der bäuerlichen Architektur und widerspiegeln das Leben und Arbeiten der Menschen in den verschiedenen Teilen Südtirols. Es ist eine Reise durch eine längst vergangene Welt. Ein Film von Roberto Condotta.</desc>
-  </programme>
-  <programme start="20261208203500 +0100" stop="20261208204930 +0100" channel="Rai Südtirol">
-    <title>SportZeit</title>
-    <sub-title/>
-    <desc>Curling ist eine typisch olympische Sportart, die dort einen Zuschauerhype erfährt, danach jedoch im Interesse wieder absackt. Dabei verlangt das Spiel mit den Steinen auf dem Eis eine physische, vor allem aber eine psychische Höchstleistung von den Athleten. Südtirol rüstet in diesem Sinne auf - mit dem Verein Curling Südtirol will man hoch hinaus.  
-Die jährliche Sportvisite müssen auch die Curler machen. Was bringt diese Untersuchung den Sportlern, welche Instrumente stehen den Medizinern zur Verfügung und warum ist diese Bescheinigung in Italien verpflichtend? Fragen, auf die unsere SportZeit die Antworten liefert.</desc>
-  </programme>
-  <programme start="20261208221000 +0100" stop="20261208223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261209200000 +0100" stop="20261209202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
