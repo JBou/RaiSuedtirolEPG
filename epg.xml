@@ -4,26 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261209200000 +0100" stop="20261209202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261209202000 +0100" stop="20261209204930 +0100" channel="Rai Südtirol">
-    <title>Pluspunkt</title>
-    <sub-title>Magazin für Verbraucherthemen, Wirtschaft und Soziales</sub-title>
-    <desc>Maßnahmen bei Mobbing am Arbeitsplatz und unter Jugendlichen. Weihnachtsschmuck unter der Lupe. Das Auto winterfit machen. 
-
-Wenn Kolleg:innen jemanden immer wieder ausgrenzen, vor anderen herabsetzen oder gezielt schlechtmachen, kann daraus Mobbing werden. Doch woran erkennt man Mobbing und was können Betroffene tun? Die Gleichstellungsrätin erklärt verschiedene Formen von Mobbing und schildert, wie sie vorgeht, wenn sich Betroffene an sie wenden. Tony Tschenett vom ASGB bringt die Sicht der Gewerkschaft ein.  
-Wir schauen auch über den Arbeitsplatz hinaus und besuchen den Jugendtreff Partschins, der seit Jahresbeginn mit einer Aktion auf Mobbing unter Jugendlichen aufmerksam macht. 
-Weihnachtsschmuck, Kerzen oder lokale Spezialitäten - auf dem Christkindlmarkt ist die Auswahl groß. Doch woran erkennt man, ob ein Produkt gut verarbeitet ist und ob es tatsächlich aus der Gegend stammt?  
-Und wir machen das Auto winterfit. Wie schützt man den Unterboden vor Streusalz und Rost? Welche Kontrollen kann man selbst erledigen und worauf kommt es im Winter beim Benziner- und beim Elektroauto an?</desc>
-  </programme>
-  <programme start="20261209221000 +0100" stop="20261209223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261210200000 +0100" stop="20261210202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
@@ -149,6 +129,141 @@ Und jetzt in der Vorweihnachtszeit begleiten wir Krippenbauer - beim Sammeln der
     <desc/>
   </programme>
   <programme start="20261213221000 +0100" stop="20261213223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261214180000 +0100" stop="20261214182800 +0100" channel="Rai Südtirol">
+    <title>Zipp TV-Kinderfernsehen</title>
+    <sub-title>Erzählkunstfestival und Kochen Kinderleicht</sub-title>
+    <desc>Zipp besucht das 9. Internationale Erzählkunstfestival in Brixen, wo Leni Leitgeb die Geschichte &quot;Als einer auszog, eine Braut zu finden...&quot; erzählt. Was macht ein junger Mann, der faul ist und am liebsten den ganzen Tag nichts anderes tun möchte als springen und tanzen? Er sucht sich eine reiche Braut! Doch dass er dabei ausgerechnet in ein düsteres Loch fällt, damit hat er nicht gerechnet. Und dort wartet auch noch eine Ratte auf ihn. Ob er am Ende trotzdem noch eine Frau findet? Begleitet wird die Erzählung von live gespielten Klängen auf Gitarre, Zither, Hackbrett und Flöte. 
+Orangensaft, Eier und viel Naturjoghurt sind die Hauptzutaten der leckeren &quot;Orangencreme&quot;, die unsere Fernsehköchinnen Linda und Martina in dieser Folge von „Kochen kinderleicht“ zubereiten. Die Creme wird in kleine Gläser gefüllt und im heißen Wasserbad gestockt. Das Besondere an diesem Dessert: es kann sowohl heiß, als auch kalt genossen werden. Für Linda ist klar - bis die Creme vollständig abgekühlt ist, will sie auf keinen Fall warten.</desc>
+  </programme>
+  <programme start="20261214182800 +0100" stop="20261214185230 +0100" channel="Rai Südtirol">
+    <title>Land und Leute</title>
+    <sub-title>Unsere Liebe Frau im Walde St. Felix</sub-title>
+    <desc>Gelebter Glaube, außergewöhnliche Bräuche und lebendige Traditionen spielen am Deutschnonsberg eine wichtige Rolle: Rechbretter, Krippenbau und Eisbaden. Ein pensionierter Lehrer öffnet uns die Türen zu einer der ältesten Wallfahrtsstätten Tirols und erzählt von ihrer bewegten Geschichte. Mit den sogenannten Rechbrettern entdecken wir einen beinahe vergessenen Totenbrauch: Auf den Brettern, auf denen einst die Verstorbenen aufgebahrt wurden, überquerten die Menschen Wasserläufe und gedachten dabei der Toten.  
+Ein ganz besonderes Ritual pflegt hingegen seit 20 Jahren eine Gruppe von Eisbadenden am Felixer Weiher. Selbst im tiefsten Winter wagen sie den Sprung ins eiskalte Wasser. Und jetzt in der Vorweihnachtszeit begleiten wir Krippenbauer - beim Sammeln der Naturmaterialien bis hin zur liebevollen Gestaltung ihrer detailreichen Weihnachtskrippen.</desc>
+  </programme>
+  <programme start="20261214185200 +0100" stop="20261214185815 +0100" channel="Rai Südtirol">
+    <title>Südtirol Digital</title>
+    <sub-title>KI im Unterricht</sub-title>
+    <desc>KI verändert auch das Lernen und Lehren. Einige Lehrkräfte nutzen zunehmend digitale Werkzeuge für die Unterrichtsvorbereitung, zur individuellen Förderung und gemeinsam mit Schülerinnen und Schülern. Südtirol Digital zeigt, welche Möglichkeiten dadurch entstehen und welche Fähigkeiten im Umgang mit künstlicher Intelligenz künftig wichtiger werden.</desc>
+  </programme>
+  <programme start="20261214200000 +0100" stop="20261214202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261214202000 +0100" stop="20261214210500 +0100" channel="Rai Südtirol">
+    <title>Advent im Pustertal</title>
+    <sub-title>Von der Mühlbacher bis zur Lienzer Klause</sub-title>
+    <desc>Wir begeben uns auf eine winterliche Reise entlang der Pustertaler Höhenstraßen von Südtirol nach Osttirol. 
+
+Abseits der Hauptverkehrswege begegnen wir Menschen, die Weihnachten auf ihre ganz eigene Weise leben: einem alten Schneider in Terenten, Bergbauern und Krippenschnitzern, Familien und Musikern. Zwischen verschneiten Höfen, stillen Kirchen und adventlicher Musik entsteht ein atmosphärisches Bild eines ursprünglichen Weihnachtsfestes in den Bergen - geprägt von Tradition, Stille, Glaube und Gemeinschaft.</desc>
+  </programme>
+  <programme start="20261214210500 +0100" stop="20261214213404 +0100" channel="Rai Südtirol">
+    <title>Privat</title>
+    <sub-title>Sax Martl</sub-title>
+    <desc>Martin Resch alias Sax Martl ist seit Jahrzehnten auf den Bühnen unterwegs und begeistert sein Publikum als Entertainer. Doch wie sieht sein Leben abseits der Bühne aus? Der musikalische Tausendsassa stand über sieben Jahre mit den Alpen Yuppies auf der Bühne, einer international erfolgreichen Unterhaltungsband. Zu seinen besonderen Auftritten zählt auch ein musikalisches Engagement bei einer Geburtstagsfeier von Fürst Albert von Monaco. Gemeinsam mit Herbert Pixner und dessen Italo Connection sowie zahlreichen weiteren Bands sorgte er im gesamten Alpenraum für Stimmung. Doch wer ist der Mann hinter dem Partytiger? Was treibt ihn an? Der Vollblutmusiker ist verheiratet und Vater von zwei Kindern.</desc>
+  </programme>
+  <programme start="20261214213400 +0100" stop="20261214215830 +0100" channel="Rai Südtirol">
+    <title>Land und Leute</title>
+    <sub-title>Antholz</sub-title>
+    <desc>Im Dorfportrait erfahren wir, wie Antholz den Biathlonsport für sich entdeckte. Wir besuchen die Heilquelle Solomonbrunn und lernen Gottfried Leitberg näher kennen, langjähriger Wirt der Rieserfernerhütte. Bis zum Zweiten Weltkrieg war Biathlon ein Militärsport. Erst 1954 wurde die Kombination aus Langlaufen und Schießen vom Internationalen Olympischen Komitee als eigenständige Sportart anerkannt. 20 Jahre später entdeckte ein aufgeschlossener Antholzer den Sport und hatte sofort das große Ziel vor Augen, in seiner Heimat Antholz ein internationales Zentrum des Biathlons zu schaffen. In der Sendung Land und Leute erfahren wir mehr über diese Entstehungsgeschichte. Weiter in die Vergangenheit zurückblicken müssen wir, wenn es um die Heilquelle Solomonsbrunn in Antholz geht. Über das einstiege Bad und die Bedeutung der Quelle weiß die Hotelierin Denise vom heutigen Hotel Bad Solomonsbrunn bestens Bescheid. Der langjährige Hüttenwirt der Rieserfernerhütte Gottfried Leitgeb besucht einen der ältesten Höfe des Tales. Jahrzentelang warten passionierte Bergsteiger auch Ortsstellenleiter der Bergrettung Antholzertal.</desc>
+  </programme>
+  <programme start="20261214221000 +0100" stop="20261214223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261215200000 +0100" stop="20261215202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261215202000 +0100" stop="20261215203500 +0100" channel="Rai Südtirol">
+    <title>Pro &amp; Contra</title>
+    <sub-title>Diskussionssendung</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20261215203500 +0100" stop="20261215204930 +0100" channel="Rai Südtirol">
+    <title>SportZeit</title>
+    <sub-title/>
+    <desc>Die SportZeit berichtet diesmal unter anderem vom diesjährigen internationalen 4-Länder-Vergleichskampf der Skikids in Schöneben am Reschen. Kleine Skichampions aus Deutschland, Österreich, der Schweiz und Italien messen sich zwischen den Torstangen im Obervinschger Skigebiet, um bereits am Anfang der Wintersportsaison eine interessante Standortbestimmung vorzunehmen. Kompakte Sportnews der Woche und die nächsten Sporttermine in Südtirol vervollständigen das Programm.</desc>
+  </programme>
+  <programme start="20261215221000 +0100" stop="20261215223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261216200000 +0100" stop="20261216202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261216202000 +0100" stop="20261216204930 +0100" channel="Rai Südtirol">
+    <title>Minet</title>
+    <sub-title>Zuhause in der Fremde - Auf den Spuren der Kasachstandeutschen</sub-title>
+    <desc>Wer die Großstadt Almaty in Kasachstan besucht, wird dort ein deutsches Haus mit einem Museum voller lutherischer Bibeln aus dem 18. Jahrhundert finden, sowie ein deutsches Theater, in dem russischsprachige Schauspieler:innen Goethe im Original rezitieren.  
+
+Die deutschen Spuren im neuntgrößten Land der Welt führen zurück ins 18. Jahrhundert, als Katharina die Große deutsche Siedler nach Russland und andere Länder des Zarenreichs einlud. Die Nachfahren dieser &quot;Russlanddeutschen&quot; wurden unter Stalin deportiert, rund 800.000 Menschen wurden nach Kasachstan zwangsumgesiedelt, das damals zur Sowjetunion gehörte. Bis 1956 durften Deutsche ihre Siedlungen nicht verlassen, Deutsch sprachen viele nur noch im Verborgenen.  
+Heute hat die deutsche Minderheit einen guten Ruf: Sie gilt als fleißig und erfolgreich. Doch die Anzahl schrumpft. Lebten vor dem Fall des eisernen Vorhangs fast eine Million Deutsche in Kasachstan, sind es heute nur noch etwas mehr als 200.000. Die wenigsten sprechen noch die Sprache ihrer Vorfahren.  
+Diese Dokumentation von Julia Tappeiner und Agostino Fuscaldo fragt, wie sich die Russlanddeutschen in Kasachstan heute fühlen und welche Rolle die deutsche Kultur und Sprache für sie spielt. Sie begleitet Menschen, die ihre Wurzeln wiederentdecken, erzählt von der Last der Vergangenheit und vom Stolz der jungen Generation über ihre Herkunft.</desc>
+  </programme>
+  <programme start="20261216221000 +0100" stop="20261216223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261217200000 +0100" stop="20261217202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261217202000 +0100" stop="20261217213000 +0100" channel="Rai Südtirol">
+    <title>Weihnachten Nadé Natale</title>
+    <sub-title>Live aus Leifers</sub-title>
+    <desc>Seit mehr als einem Jahrzehnt gehört der offizielle dreisprachige Weihnachtsgruß des öffentlich rechtlichen Senders Rai Südtirol/Alto Adige/Ladinia zum festen Programm im Dezember. Im Zentrum stehen dabei ein Dorf oder eine Stadt in Südtirol, die dieses Projekt organisatorisch und inhaltlich mittragen. So wird die TV-Live-Übertragung jedes Mal zu einem großartigen festlichen Ereignis. Auch in Leifers, unserem Grußort 2026, werden bereits eifrig Vorbereitungen für diese Fernsehsendung am 17. Dezember ab 20.20 Uhr getroffen. Der neue Hauptplatz mit der Pfarrkirche und seinem architektonischen Rahmen wird zum Schauplatz festlicher Kultur und schöner Begegnungen. Gemeinde, Tourismusverein, Musikschule, Chöre, Musikgruppen, Theatervereine, Handwerker, Rudy Giovannini und viele andere unterstützen mit ihren Beiträgen diese Idee, die alle Südtiroler:innen im weihnachtlichen Geiste verbinden soll. Moderiert wird der Abend von Gertrud Prenn, Tommaso Zamboni und Sara Frenner. Leifers und Rai Südtirol grüßen das ganze Land und freuen sich sehr auf diesen Sendeabend aus der jüngsten Stadt Südtirols!</desc>
+  </programme>
+  <programme start="20261217221000 +0100" stop="20261217223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261218180000 +0100" stop="20261218183800 +0100" channel="Rai Südtirol">
+    <title>Momentum</title>
+    <sub-title>Andrea Mair - Was bleibt, ist Liebe </sub-title>
+    <desc>Wie lebt man weiter, wenn sich das eigene Leben von einem Tag auf den anderen für immer verändert? Andrea Mair aus Rodeneck kennt diese Frage nur zu gut. Im Sommer 2019 verliert sie ihre 17-jährige Tochter Miri bei einem Verkehrsunfall. Ein Schicksalsschlag, der ihr Leben in ein &quot;Vorher&quot; und ein &quot;Nachher&quot; teilt. In der neuen Folge von Momentum erzählt Andrea mit großer Offenheit von ihrer Trauer, von Erinnerungen, die bis heute Kraft geben, und von ihrem Weg zurück ins Leben. Gemeinsam mit ihrem Partner Ewald, ihrer Schwester Petra und an Orten, die für sie eine besondere Bedeutung haben, blickt sie auf eine Geschichte, die tief berührt. Heute arbeitet Andrea im Kinderdorf in Brixen und begleitet dort Kinder in schwierigen Lebenssituationen. Sie hat ein Buch geschrieben, hält Lesungen und spricht mit Menschen, die selbst Verluste erlebt haben. Dabei zeigt sie, dass Trauer und Hoffnung kein Widerspruch sein müssen. Es ist eine Reise durch Schmerz, Liebe und die Kraft, trotz allem wieder nach vorne zu schauen. Ein bewegendes Porträt über Verlust, Hoffnung und die Erkenntnis, dass Liebe den Tod überdauern kann. Denn manchmal bleibt am Ende genau das, was am Anfang schon da war: Liebe.</desc>
+  </programme>
+  <programme start="20261218183800 +0100" stop="20261218185230 +0100" channel="Rai Südtirol">
+    <title>SportZeit</title>
+    <sub-title/>
+    <desc>Die SportZeit berichtet diesmal unter anderem vom diesjährigen internationalen 4-Länder-Vergleichskampf der Skikids in Schöneben am Reschen. Kleine Skichampions aus Deutschland, Österreich, der Schweiz und Italien messen sich zwischen den Torstangen im Obervinschger Skigebiet, um bereits am Anfang der Wintersportsaison eine interessante Standortbestimmung vorzunehmen. Kompakte Sportnews der Woche und die nächsten Sporttermine in Südtirol vervollständigen das Programm.</desc>
+  </programme>
+  <programme start="20261218185200 +0100" stop="20261218185811 +0100" channel="Rai Südtirol">
+    <title>Südtirol Digital</title>
+    <sub-title>Digitalisierung beim Bauen</sub-title>
+    <desc>Die Baubranche verändert sich: Arbeitsabläufe werden vernetzter, Informationen schneller verfügbar und Gebäude zunehmend am Computer geplant. Südtirol Digital zeigt, wie BIM diese Entwicklung vorantreibt und wo noch Herausforderungen liegen.</desc>
+  </programme>
+  <programme start="20261218200000 +0100" stop="20261218202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261218202000 +0100" stop="20261218210442 +0100" channel="Rai Südtirol">
+    <title>Ignaz Vinzenz Zingerle</title>
+    <sub-title>Auf den Spuren der Sagen und der Geschichte Tirols</sub-title>
+    <desc>Ignaz Vinzenz Zingerle aus Meran war der prägende Tiroler Sagenforscher, Germanisten und Volkskundlern des 19. Jahrhunderts. 
+
+Über 1000 Sagen hat er vor dem Vergessen bewahrt. Der Erhalt von Kunst- und Baudenkmälern war ihm wichtig. Und als Germanist, so wie als Freund der Gebrüder Grimm, erforschte er die Wurzeln der deutschen Hochsprache. Ignaz Vinzenz Zingerle - Auf den Spuren der Sagen und der Geschichte Tirols. Der Dokumentarfilm von Christoph Wieser.</desc>
+  </programme>
+  <programme start="20261218210500 +0100" stop="20261218215940 +0100" channel="Rai Südtirol">
+    <title>Faszination Krippen</title>
+    <sub-title/>
+    <desc>Geschichten von Figurenschnitzern und Krippenbauern In Südtirol findet man nicht nur zahlreiche Holzbildhauer und Krippenbauer, sondern auch interessante Sammlungen, teils sogar eigene Krippenmuseen, die nicht nur Weihnachtskrippen verschiedenster Art, sondern auch Passionskrippen präsentieren, und greifbar vor Augen führen, welch unterschiedliche Materialien dabei zum Einsatz kommen können. Die stilistische Vielfalt an Krippen ist enorm, genauso die Kreativität, mit der ihre Schöpfer ans Werk gehen und die Betrachter damit immer wieder aufs Neue faszinieren. So findet man traditionelle, aber auch moderne Krippen, Alpenländische ebenso wie Orientalische. Filmemacherin Claudia Bosch beschäftigt sich in ihrer Dokumentation mit unterschiedlichen Krippenbegeisterten und deren vielfältiger Passion.</desc>
+  </programme>
+  <programme start="20261218221000 +0100" stop="20261218223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
