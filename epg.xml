@@ -4,24 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261210200000 +0100" stop="20261210202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261210202000 +0100" stop="20261210204930 +0100" channel="Rai Südtirol">
-    <title>Südtirol Magazin</title>
-    <sub-title>Advent und Weihnachten </sub-title>
-    <desc>Eine besinnliche Zeit bei Kerzenschein und Weihnachtsgeschichten. Und viele erinnern sich zurück an die eigene Kindheit. Es moderiert Karin Gschnitzer.         
-
-Auf dem selbst gebundenen Adventskranz aus duftenden Fichtenzweigen brennt die zweite Kerze, der Duft von selbstgebackenen Keksen erfüllt das ganze Haus. Jeden Morgen wird ein Türchen am Adventskalender geöffnet und verkürzt das Warten auf das große Fest. Erinnert Sie das an Ihre Kindheit? Das Südtirol Magazin macht sich auf die Suche nach alten Traditionen in der Adventszeit.  
-In der Reihe &quot;Wiedersehen&quot; zeigen wir einen Ausschnitt aus dem Film &quot;Weihnachten im Anflug&quot; und in der Rubrik &quot;Unser Gedächtnis&quot; zeigen wir Bilder aus dem Amt für Film und Medien über das Peter Mayr Denkmal.</desc>
-  </programme>
-  <programme start="20261210221000 +0100" stop="20261210223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261211175900 +0100" stop="20261211182830 +0100" channel="Rai Südtirol">
     <title>Südtirol Magazin</title>
     <sub-title>Advent und Weihnachten </sub-title>
@@ -264,6 +246,42 @@ Diese Dokumentation von Julia Tappeiner und Agostino Fuscaldo fragt, wie sich di
     <desc>Geschichten von Figurenschnitzern und Krippenbauern In Südtirol findet man nicht nur zahlreiche Holzbildhauer und Krippenbauer, sondern auch interessante Sammlungen, teils sogar eigene Krippenmuseen, die nicht nur Weihnachtskrippen verschiedenster Art, sondern auch Passionskrippen präsentieren, und greifbar vor Augen führen, welch unterschiedliche Materialien dabei zum Einsatz kommen können. Die stilistische Vielfalt an Krippen ist enorm, genauso die Kreativität, mit der ihre Schöpfer ans Werk gehen und die Betrachter damit immer wieder aufs Neue faszinieren. So findet man traditionelle, aber auch moderne Krippen, Alpenländische ebenso wie Orientalische. Filmemacherin Claudia Bosch beschäftigt sich in ihrer Dokumentation mit unterschiedlichen Krippenbegeisterten und deren vielfältiger Passion.</desc>
   </programme>
   <programme start="20261218221000 +0100" stop="20261218223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261219180000 +0100" stop="20261219182946 +0100" channel="Rai Südtirol">
+    <title>Erlebnis Südtirol</title>
+    <sub-title>Made in Südtirol: Visuelle Gestaltung</sub-title>
+    <desc>Petra Tschenett besucht kreative Köpfe im Bereich der visuellen Gestaltung. Täglich sind wir von Grafiken, Schriften und Farben umgeben - auf der Straße, in Büchern, in der Werbung. Diese visuellen Elemente beachten wir meist nicht bewusst, obwohl sie einen Einfluss auf unsere Entscheidungen haben. Petra Tschenett stellt kreative Köpfe vor, die mit ihren Arbeiten die Welt der visuellen Gestaltung mitprägen.</desc>
+  </programme>
+  <programme start="20261219182900 +0100" stop="20261219185830 +0100" channel="Rai Südtirol">
+    <title>Minet</title>
+    <sub-title>Zuhause in der Fremde - Auf den Spuren der Kasachstandeutschen</sub-title>
+    <desc>Wer die Großstadt Almaty in Kasachstan besucht, wird dort ein deutsches Haus mit einem Museum voller lutherischer Bibeln aus dem 18. Jahrhundert finden, sowie ein deutsches Theater, in dem russischsprachige Schauspieler:innen Goethe im Original rezitieren. Die deutschen Spuren im neuntgrößten Land der Welt führen zurück ins 18. Jahrhundert, als Katharina die Große deutsche Siedler nach Russland und andere Länder des Zarenreichs einlud. Die Nachfahren dieser &quot;Russlanddeutschen&quot; wurden unter Stalin deportiert, rund 800.000 Menschen wurden nach Kasachstan zwangsumgesiedelt, das damals zur Sowjetunion gehörte. Bis 1956 durften Deutsche ihre Siedlungen nicht verlassen, Deutsch sprachen viele nur noch im Verborgenen.  
+Heute hat die deutsche Minderheit einen guten Ruf: Sie gilt als fleißig und erfolgreich. Doch die Anzahl schrumpft. Lebten vor dem Fall des eisernen Vorhangs fast eine Million Deutsche in Kasachstan, sind es heute nur noch etwas mehr als 200.000. Die wenigsten sprechen noch die Sprache ihrer Vorfahren.  
+Diese Dokumentation von Julia Tappeiner und Agostino Fuscaldo fragt, wie sich die Russlanddeutschen in Kasachstan heute fühlen und welche Rolle die deutsche Kultur und Sprache für sie spielt. Sie begleitet Menschen, die ihre Wurzeln wiederentdecken, erzählt von der Last der Vergangenheit und vom Stolz der jungen Generation über ihre Herkunft.</desc>
+  </programme>
+  <programme start="20261219200000 +0100" stop="20261219202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261219202000 +0100" stop="20261219202400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Manuela Unterthiner</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261219202400 +0100" stop="20261219210904 +0100" channel="Rai Südtirol">
+    <title>Neue Armut</title>
+    <sub-title>Südtirols Mittelstand unter Druck</sub-title>
+    <desc>Südtirol zählt zu den wohlhabenden Ländern - in Italien, aber auch in Europa. Den Familien und den Haushalten geht es gut. Laut der vorherrschenden Meinung. 
+
+In ihrem Dokumentarfilm geht Jutta Kußtatscher, Journalistin und Drehbuchautorin, der Frage nach, wie sich die lang anhaltende Inflation und die zunehmenden Teuerungen auf Haushalte und Familien auswirken: Es zeigt sich: Immer mehr Personen aus dem Mittelstand suchen nach Strategien und Wegen, mit ihrem Einkommen bis ans Ende des Monats zu gelangen. Betroffene erzählen von ihrem Stress, die sich niemals vorgestellt haben, in finanziell derart angespannte Situationen zu geraten. Die Schuldenberatung der Caritas Südtirol beschreibt wie sich ihre Klientel in den vergangenen Jahren  
+geändert hat. Und die Überschuldungsstelle der Handelskammer Bozen skizziert den Weg der privaten Insolvenz als Chance für einen Neuanfang. 
+Ein Dokumentarfilm zum Zeitgeist dieser Jahre.</desc>
+  </programme>
+  <programme start="20261219221000 +0100" stop="20261219223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
