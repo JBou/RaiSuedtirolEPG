@@ -4,52 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261211175900 +0100" stop="20261211182830 +0100" channel="Rai Südtirol">
-    <title>Südtirol Magazin</title>
-    <sub-title>Advent und Weihnachten </sub-title>
-    <desc>Eine besinnliche Zeit bei Kerzenschein und Weihnachtsgeschichten. Und viele erinnern sich zurück an die eigene Kindheit. Es moderiert Karin Gschnitzer.         
-Auf dem selbst gebundenen Adventskranz aus duftenden Fichtenzweigen brennt die zweite Kerze, der Duft von selbstgebackenen Keksen erfüllt das ganze Haus. Jeden Morgen wird ein Türchen am Adventskalender geöffnet und verkürzt das Warten auf das große Fest. Erinnert Sie das an Ihre Kindheit? Das Südtirol Magazin macht sich auf die Suche nach alten Traditionen in der Adventszeit.  
-In der Reihe &quot;Wiedersehen&quot; zeigen wir einen Ausschnitt aus dem Film &quot;Weihnachten im Anflug&quot; und in der Rubrik &quot;Unser Gedächtnis&quot; zeigen wir Bilder aus dem Amt für Film und Medien über das Peter Mayr Denkmal.</desc>
-  </programme>
-  <programme start="20261211182900 +0100" stop="20261211184330 +0100" channel="Rai Südtirol">
-    <title>SportZeit</title>
-    <sub-title/>
-    <desc>Curling ist eine typisch olympische Sportart, die dort einen Zuschauerhype erfährt, danach jedoch im Interesse wieder absackt. Dabei verlangt das Spiel mit den Steinen auf dem Eis eine physische, vor allem aber eine psychische Höchstleistung von den Athleten. Südtirol rüstet in diesem Sinne auf - mit dem Verein Curling Südtirol will man hoch hinaus. Die jährliche Sportvisite müssen auch die Curler machen. Was bringt diese Untersuchung den Sportlern, welche Instrumente stehen den Medizinern zur Verfügung und warum ist diese Bescheinigung in Italien verpflichtend? Fragen, auf die unsere SportZeit die Antworten liefert.</desc>
-  </programme>
-  <programme start="20261211184300 +0100" stop="20261211185845 +0100" channel="Rai Südtirol">
-    <title>Bergwelt Spuren</title>
-    <sub-title>Hundestaffel</sub-title>
-    <desc>Wie die Bergrettung Lawinenhunde auf die Personensuche im Schnee vorbereitet.</desc>
-  </programme>
-  <programme start="20261211200000 +0100" stop="20261211202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261211202000 +0100" stop="20261211210430 +0100" channel="Rai Südtirol">
-    <title>Lebenslinien</title>
-    <sub-title>70 Jahre Südtiroler Kinderdorf </sub-title>
-    <desc>Was hilft, wenn die Kleinfamilie unter Druck kommt? Seit 70 Jahren nimmt das Südtiroler Kinderdorf Kinder und Jugendliche auf. Dazu ein filmisches Porträt von Angelika König. 
-
-Die Filmemacherin zeichnet die Entwicklung nach, von der Kinderdorfmutter zum Team aus Erziehern und Therapeutinnen, von der Ersatzfamilie zum Prinzip der Prävention. Es gab große Veränderungen, die den politischen, wirtschaftlichen und sozialen Umwälzungen der Südtiroler Gesellschaft folgten. Die Formen des Zusammenlebens und der Zusammenarbeit haben sich weiterentwickelt, ebenso wie die pädagogischen Leitlinien aus den Gründerjahren. Zu Wort kommen Wegbegleiter:innen , ehemalige Dorfbewohner:innen und Jugendliche von heute kommen und bezeugen die Wichtigkeit dieser Sozialgenossenschaft.</desc>
-  </programme>
-  <programme start="20261211210500 +0100" stop="20261211214549 +0100" channel="Rai Südtirol">
-    <title>Vom Dorfladen zur digitalen Welt</title>
-    <sub-title>Südtirols Handel im Wandel der Zeit</sub-title>
-    <desc>Wie haben Handel und Dienstleistung Südtirol geprägt und wie haben sie sich über die
-Jahrzehnte verändert? Der Film von Markus Frings und Audrey Schwarz erzählt von Pioniergeist,
-Wandel und Menschen, die unser Land wirtschaftlich und gesellschaftlich mitgestaltet haben. Vom kleinen Dorfladen bis zur digitalen Welt entsteht ein lebendiges Porträt einer vielseitigen Branche, die alle Wirtschaftsbereiche beeinflusst und vor großen Herausforderungen steht.</desc>
-  </programme>
-  <programme start="20261211214600 +0100" stop="20261211215901 +0100" channel="Rai Südtirol">
-    <title>Pfote</title>
-    <sub-title>Hochlandrind Flora</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20261211221000 +0100" stop="20261211223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261212180000 +0100" stop="20261212182930 +0100" channel="Rai Südtirol">
     <title>Trend</title>
     <sub-title>Das Wirtschaftsmagazin</sub-title>
@@ -282,6 +236,26 @@ geändert hat. Und die Überschuldungsstelle der Handelskammer Bozen skizziert d
 Ein Dokumentarfilm zum Zeitgeist dieser Jahre.</desc>
   </programme>
   <programme start="20261219221000 +0100" stop="20261219223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261220200000 +0100" stop="20261220202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau mit Sport</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261220202000 +0100" stop="20261220210427 +0100" channel="Rai Südtirol">
+    <title>Weihnachten - Reportage</title>
+    <sub-title>Krippen, Bäume, Licht</sub-title>
+    <desc>Weihnachten: Unsere Reportage stellt Frauen und Männer vor, die an Weihnachten besonders gefordert sind. Dekorateure und Konditoren, Helfer der Vinzenzgemeinschaft und Sänger. Florian Pircher gestaltet Schaufenster, Bühnen und Märkte, der Gastwirt Walter Wiesthaler bemüht sich um einen besonderen Weihnachtsmarkt - und bei Konditorin Sieglinde Pircher herrscht Hochbetrieb. Paul Gartner aus Luttach lädt in sein bemerkenswertes Krippenmuseum ein. Wo die Christbäume wachsen und warum wir uns Bäume in die Stube stellen, wissen die Brüder Vieider und Helmuth Hofer vom Weinreichhof in Marling. Bei all der Geschäftigkeit wird oft vergessen, dass nicht jeder feiern kann. Die Brüder und Schwestern der Südtiroler Vinzenzgemeinschaft arbeiten freiwillig in der Kleiderkammer, um Bedürftige zu unterstützen. In seiner Reportage hat Andreas Niederkofler auch Bilder und Musik aus der Pfarrkirche Bruneck eingefangen.</desc>
+  </programme>
+  <programme start="20261220210400 +0100" stop="20261220210800 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Manuela Unterthiner</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261220221000 +0100" stop="20261220223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
