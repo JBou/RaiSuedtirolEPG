@@ -4,47 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261212180000 +0100" stop="20261212182930 +0100" channel="Rai Südtirol">
-    <title>Trend</title>
-    <sub-title>Das Wirtschaftsmagazin</sub-title>
-    <desc>Wie entstehen Handschuhe made in Südtirol? Wie legen junge Menschen ihr Geld an? Was bringt die vereinfachte Steuerregelung den Selbständigen - und der Wirtschaft?   
-Ein Bozner Unternehmen hat über viele Jahre eine starke Marktposition in einer Nische aufgebaut. Das Beispiel der Firma Reusch, die auf Handschuhe für den Wintersport spezialisiert ist, zeigt, wie Unternehmen im internationalen Sportartikelsektor heute organisiert sind. 
-Die Fachmesse Interpoma ist auch ein Schaufenster der vielen Südtiroler Maschinen- und Anlagenbauer, die zu einem bedeutenden Sektor gewachsen sind, so wie Fruitmac.  
-Junge Menschen interessieren sich heute für Geldanlage und Finanzprodukte. Sie informieren sich meist über Social Media und YouTube. Manche legen kleine Beträge an und manche Finanzinstitute richten ihre Angebote an junge Leute aus. Aber was sagen Expert:innen aus dem Finanzbereich über die Chancen und Risiken?  
-Außerdem geht es um das &quot;regime forfettario&quot;, eine vereinfachte Steuerregelung für Selbstständige und kleine Unternehmen. Wie die Regelung funktioniert und welche Folgen die Steuerregelung für die Südtiroler Unternehmenslandschaft haben kann, ist Thema in Trend. Denn niedrige Steuern fördern nicht automatisch die Wirtschaft, sagen Fachleute.</desc>
-  </programme>
-  <programme start="20261212182900 +0100" stop="20261212185830 +0100" channel="Rai Südtirol">
-    <title>Pluspunkt</title>
-    <sub-title>Magazin für Verbraucherthemen, Wirtschaft und Soziales</sub-title>
-    <desc>Maßnahmen bei Mobbing am Arbeitsplatz und unter Jugendlichen. Weihnachtsschmuck unter der Lupe. Das Auto winterfit machen. Wenn Kolleg:innen jemanden immer wieder ausgrenzen, vor anderen herabsetzen oder gezielt schlechtmachen, kann daraus Mobbing werden. Doch woran erkennt man Mobbing und was können Betroffene tun? Die Gleichstellungsrätin erklärt verschiedene Formen von Mobbing und schildert, wie sie vorgeht, wenn sich Betroffene an sie wenden. Tony Tschenett vom ASGB bringt die Sicht der Gewerkschaft ein.  
-Wir schauen auch über den Arbeitsplatz hinaus und besuchen den Jugendtreff Partschins, der seit Jahresbeginn mit einer Aktion auf Mobbing unter Jugendlichen aufmerksam macht. 
-Weihnachtsschmuck, Kerzen oder lokale Spezialitäten - auf dem Christkindlmarkt ist die Auswahl groß. Doch woran erkennt man, ob ein Produkt gut verarbeitet ist und ob es tatsächlich aus der Gegend stammt?  
-Und wir machen das Auto winterfit. Wie schützt man den Unterboden vor Streusalz und Rost? Welche Kontrollen kann man selbst erledigen und worauf kommt es im Winter beim Benziner- und beim Elektroauto an?</desc>
-  </programme>
-  <programme start="20261212200000 +0100" stop="20261212202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261212202000 +0100" stop="20261212202400 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Alfred E. Mair</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261212202400 +0100" stop="20261212205405 +0100" channel="Rai Südtirol">
-    <title>Sagenhafter Advent im Tauferer Ahrntal</title>
-    <sub-title/>
-    <desc>Besinnliche Adventmusik an wunderschönen Orten, alte Geschichten und verschneite Landschaften. Ein Film von Lisa Hintner und Rudy Kaneider. 
-
-Wir besuchen das tief verschneite Heilig-Geist-Kirchlein am Talschluss bei Kasern. Die Familienmusik Huber aus Luttach besingt dort die besinnliche Adventszeit. 
-Der Weißnbachl-Bauer in St. Johann sitzt an den Winterabenden gern am warmen Ofen und erinnert sich zurück an früher.  
-Beim Waldlechnhof in Steinhaus schleicht an kalten Winternächten das Wild bis ins Tal herunter, sucht nach Futter und findet meistens eine kleine Bescherung: Wenn es um die Wildtierfütterung geht, helfen die Bauern und Jäger des Ahrntals alle zusammen.</desc>
-  </programme>
-  <programme start="20261212221000 +0100" stop="20261212223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261213200000 +0100" stop="20261213202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau mit Sport</title>
     <sub-title/>
