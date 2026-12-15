@@ -4,50 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261214180000 +0100" stop="20261214182800 +0100" channel="Rai Südtirol">
-    <title>Zipp TV-Kinderfernsehen</title>
-    <sub-title>Erzählkunstfestival und Kochen Kinderleicht</sub-title>
-    <desc>Zipp besucht das 9. Internationale Erzählkunstfestival in Brixen, wo Leni Leitgeb die Geschichte &quot;Als einer auszog, eine Braut zu finden...&quot; erzählt. Was macht ein junger Mann, der faul ist und am liebsten den ganzen Tag nichts anderes tun möchte als springen und tanzen? Er sucht sich eine reiche Braut! Doch dass er dabei ausgerechnet in ein düsteres Loch fällt, damit hat er nicht gerechnet. Und dort wartet auch noch eine Ratte auf ihn. Ob er am Ende trotzdem noch eine Frau findet? Begleitet wird die Erzählung von live gespielten Klängen auf Gitarre, Zither, Hackbrett und Flöte. 
-Orangensaft, Eier und viel Naturjoghurt sind die Hauptzutaten der leckeren &quot;Orangencreme&quot;, die unsere Fernsehköchinnen Linda und Martina in dieser Folge von „Kochen kinderleicht“ zubereiten. Die Creme wird in kleine Gläser gefüllt und im heißen Wasserbad gestockt. Das Besondere an diesem Dessert: es kann sowohl heiß, als auch kalt genossen werden. Für Linda ist klar - bis die Creme vollständig abgekühlt ist, will sie auf keinen Fall warten.</desc>
-  </programme>
-  <programme start="20261214182800 +0100" stop="20261214185230 +0100" channel="Rai Südtirol">
-    <title>Land und Leute</title>
-    <sub-title>Unsere Liebe Frau im Walde St. Felix</sub-title>
-    <desc>Gelebter Glaube, außergewöhnliche Bräuche und lebendige Traditionen spielen am Deutschnonsberg eine wichtige Rolle: Rechbretter, Krippenbau und Eisbaden. Ein pensionierter Lehrer öffnet uns die Türen zu einer der ältesten Wallfahrtsstätten Tirols und erzählt von ihrer bewegten Geschichte. Mit den sogenannten Rechbrettern entdecken wir einen beinahe vergessenen Totenbrauch: Auf den Brettern, auf denen einst die Verstorbenen aufgebahrt wurden, überquerten die Menschen Wasserläufe und gedachten dabei der Toten.  
-Ein ganz besonderes Ritual pflegt hingegen seit 20 Jahren eine Gruppe von Eisbadenden am Felixer Weiher. Selbst im tiefsten Winter wagen sie den Sprung ins eiskalte Wasser. Und jetzt in der Vorweihnachtszeit begleiten wir Krippenbauer - beim Sammeln der Naturmaterialien bis hin zur liebevollen Gestaltung ihrer detailreichen Weihnachtskrippen.</desc>
-  </programme>
-  <programme start="20261214185200 +0100" stop="20261214185815 +0100" channel="Rai Südtirol">
-    <title>Südtirol Digital</title>
-    <sub-title>KI im Unterricht</sub-title>
-    <desc>KI verändert auch das Lernen und Lehren. Einige Lehrkräfte nutzen zunehmend digitale Werkzeuge für die Unterrichtsvorbereitung, zur individuellen Förderung und gemeinsam mit Schülerinnen und Schülern. Südtirol Digital zeigt, welche Möglichkeiten dadurch entstehen und welche Fähigkeiten im Umgang mit künstlicher Intelligenz künftig wichtiger werden.</desc>
-  </programme>
-  <programme start="20261214200000 +0100" stop="20261214202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261214202000 +0100" stop="20261214210500 +0100" channel="Rai Südtirol">
-    <title>Advent im Pustertal</title>
-    <sub-title>Von der Mühlbacher bis zur Lienzer Klause</sub-title>
-    <desc>Wir begeben uns auf eine winterliche Reise entlang der Pustertaler Höhenstraßen von Südtirol nach Osttirol. 
-
-Abseits der Hauptverkehrswege begegnen wir Menschen, die Weihnachten auf ihre ganz eigene Weise leben: einem alten Schneider in Terenten, Bergbauern und Krippenschnitzern, Familien und Musikern. Zwischen verschneiten Höfen, stillen Kirchen und adventlicher Musik entsteht ein atmosphärisches Bild eines ursprünglichen Weihnachtsfestes in den Bergen - geprägt von Tradition, Stille, Glaube und Gemeinschaft.</desc>
-  </programme>
-  <programme start="20261214210500 +0100" stop="20261214213404 +0100" channel="Rai Südtirol">
-    <title>Privat</title>
-    <sub-title>Sax Martl</sub-title>
-    <desc>Martin Resch alias Sax Martl ist seit Jahrzehnten auf den Bühnen unterwegs und begeistert sein Publikum als Entertainer. Doch wie sieht sein Leben abseits der Bühne aus? Der musikalische Tausendsassa stand über sieben Jahre mit den Alpen Yuppies auf der Bühne, einer international erfolgreichen Unterhaltungsband. Zu seinen besonderen Auftritten zählt auch ein musikalisches Engagement bei einer Geburtstagsfeier von Fürst Albert von Monaco. Gemeinsam mit Herbert Pixner und dessen Italo Connection sowie zahlreichen weiteren Bands sorgte er im gesamten Alpenraum für Stimmung. Doch wer ist der Mann hinter dem Partytiger? Was treibt ihn an? Der Vollblutmusiker ist verheiratet und Vater von zwei Kindern.</desc>
-  </programme>
-  <programme start="20261214213400 +0100" stop="20261214215830 +0100" channel="Rai Südtirol">
-    <title>Land und Leute</title>
-    <sub-title>Antholz</sub-title>
-    <desc>Im Dorfportrait erfahren wir, wie Antholz den Biathlonsport für sich entdeckte. Wir besuchen die Heilquelle Solomonbrunn und lernen Gottfried Leitberg näher kennen, langjähriger Wirt der Rieserfernerhütte. Bis zum Zweiten Weltkrieg war Biathlon ein Militärsport. Erst 1954 wurde die Kombination aus Langlaufen und Schießen vom Internationalen Olympischen Komitee als eigenständige Sportart anerkannt. 20 Jahre später entdeckte ein aufgeschlossener Antholzer den Sport und hatte sofort das große Ziel vor Augen, in seiner Heimat Antholz ein internationales Zentrum des Biathlons zu schaffen. In der Sendung Land und Leute erfahren wir mehr über diese Entstehungsgeschichte. Weiter in die Vergangenheit zurückblicken müssen wir, wenn es um die Heilquelle Solomonsbrunn in Antholz geht. Über das einstiege Bad und die Bedeutung der Quelle weiß die Hotelierin Denise vom heutigen Hotel Bad Solomonsbrunn bestens Bescheid. Der langjährige Hüttenwirt der Rieserfernerhütte Gottfried Leitgeb besucht einen der ältesten Höfe des Tales. Jahrzentelang warten passionierte Bergsteiger auch Ortsstellenleiter der Bergrettung Antholzertal.</desc>
-  </programme>
-  <programme start="20261214221000 +0100" stop="20261214223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261215200000 +0100" stop="20261215202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
