@@ -4,26 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261215200000 +0100" stop="20261215202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261215202000 +0100" stop="20261215203500 +0100" channel="Rai Südtirol">
-    <title>Pro &amp; Contra</title>
-    <sub-title>Diskussionssendung</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20261215203500 +0100" stop="20261215204930 +0100" channel="Rai Südtirol">
-    <title>SportZeit</title>
-    <sub-title/>
-    <desc>Die SportZeit berichtet diesmal unter anderem vom diesjährigen internationalen 4-Länder-Vergleichskampf der Skikids in Schöneben am Reschen. Kleine Skichampions aus Deutschland, Österreich, der Schweiz und Italien messen sich zwischen den Torstangen im Obervinschger Skigebiet, um bereits am Anfang der Wintersportsaison eine interessante Standortbestimmung vorzunehmen. Kompakte Sportnews der Woche und die nächsten Sporttermine in Südtirol vervollständigen das Programm.</desc>
-  </programme>
-  <programme start="20261215221000 +0100" stop="20261215223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261216200000 +0100" stop="20261216202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
