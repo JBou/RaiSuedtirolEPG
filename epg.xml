@@ -4,25 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261216200000 +0100" stop="20261216202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261216202000 +0100" stop="20261216204930 +0100" channel="Rai Südtirol">
-    <title>Minet</title>
-    <sub-title>Zuhause in der Fremde - Auf den Spuren der Kasachstandeutschen</sub-title>
-    <desc>Wer die Großstadt Almaty in Kasachstan besucht, wird dort ein deutsches Haus mit einem Museum voller lutherischer Bibeln aus dem 18. Jahrhundert finden, sowie ein deutsches Theater, in dem russischsprachige Schauspieler:innen Goethe im Original rezitieren.  
-
-Die deutschen Spuren im neuntgrößten Land der Welt führen zurück ins 18. Jahrhundert, als Katharina die Große deutsche Siedler nach Russland und andere Länder des Zarenreichs einlud. Die Nachfahren dieser &quot;Russlanddeutschen&quot; wurden unter Stalin deportiert, rund 800.000 Menschen wurden nach Kasachstan zwangsumgesiedelt, das damals zur Sowjetunion gehörte. Bis 1956 durften Deutsche ihre Siedlungen nicht verlassen, Deutsch sprachen viele nur noch im Verborgenen.  
-Heute hat die deutsche Minderheit einen guten Ruf: Sie gilt als fleißig und erfolgreich. Doch die Anzahl schrumpft. Lebten vor dem Fall des eisernen Vorhangs fast eine Million Deutsche in Kasachstan, sind es heute nur noch etwas mehr als 200.000. Die wenigsten sprechen noch die Sprache ihrer Vorfahren.  
-Diese Dokumentation von Julia Tappeiner und Agostino Fuscaldo fragt, wie sich die Russlanddeutschen in Kasachstan heute fühlen und welche Rolle die deutsche Kultur und Sprache für sie spielt. Sie begleitet Menschen, die ihre Wurzeln wiederentdecken, erzählt von der Last der Vergangenheit und vom Stolz der jungen Generation über ihre Herkunft.</desc>
-  </programme>
-  <programme start="20261216221000 +0100" stop="20261216223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261217200000 +0100" stop="20261217202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
