@@ -4,21 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261217200000 +0100" stop="20261217202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261217202000 +0100" stop="20261217213000 +0100" channel="Rai Südtirol">
-    <title>Weihnachten Nadé Natale</title>
-    <sub-title>Live aus Leifers</sub-title>
-    <desc>Seit mehr als einem Jahrzehnt gehört der offizielle dreisprachige Weihnachtsgruß des öffentlich rechtlichen Senders Rai Südtirol/Alto Adige/Ladinia zum festen Programm im Dezember. Im Zentrum stehen dabei ein Dorf oder eine Stadt in Südtirol, die dieses Projekt organisatorisch und inhaltlich mittragen. So wird die TV-Live-Übertragung jedes Mal zu einem großartigen festlichen Ereignis. Auch in Leifers, unserem Grußort 2026, werden bereits eifrig Vorbereitungen für diese Fernsehsendung am 17. Dezember ab 20.20 Uhr getroffen. Der neue Hauptplatz mit der Pfarrkirche und seinem architektonischen Rahmen wird zum Schauplatz festlicher Kultur und schöner Begegnungen. Gemeinde, Tourismusverein, Musikschule, Chöre, Musikgruppen, Theatervereine, Handwerker, Rudy Giovannini und viele andere unterstützen mit ihren Beiträgen diese Idee, die alle Südtiroler:innen im weihnachtlichen Geiste verbinden soll. Moderiert wird der Abend von Gertrud Prenn, Tommaso Zamboni und Sara Frenner. Leifers und Rai Südtirol grüßen das ganze Land und freuen sich sehr auf diesen Sendeabend aus der jüngsten Stadt Südtirols!</desc>
-  </programme>
-  <programme start="20261217221000 +0100" stop="20261217223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261218180000 +0100" stop="20261218183800 +0100" channel="Rai Südtirol">
     <title>Momentum</title>
     <sub-title>Andrea Mair - Was bleibt, ist Liebe </sub-title>
@@ -108,6 +93,195 @@ Ein Dokumentarfilm zum Zeitgeist dieser Jahre.</desc>
     <desc/>
   </programme>
   <programme start="20261220221000 +0100" stop="20261220223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221182800 +0100" channel="Rai Südtirol">
+    <title>Zipp TV-Kinderfernsehen</title>
+    <sub-title>Weihnachtsbaumaktion in der Wildnisschule</sub-title>
+    <desc>Was wäre Weihnachten ohne Christbaum? Die Zipp-Reporter besuchen die Wildnisschule &quot;Wurzel&quot;, wo einige junge Fichten darauf warten, als Weihnachtsbaum ein neues Zuhause zu finden. Die Bäume wurden zuvor von der Forstbehörde ausgewählt und zum Schneiden freigegeben. Gemeinsam mit anderen Kindern machen sich die Zipp-Reporter auf die Suche nach ihrem ganz besonderen Weihnachtsbaum. Dabei geht es nicht nur ums Aussuchen, sondern auch darum, den Baum und die Natur bewusst wahrzunehmen. Anschließend wärmen sich alle am Lagerfeuer auf, wo sie das mitgebrachte Essen grillen können.  
+Danach gibt es eine Adventsgeschichte und einen Lesetipp &quot;Kuhnigunde und die magischen Rauhnächte&quot;.</desc>
+  </programme>
+  <programme start="20261221182800 +0100" stop="20261221185116 +0100" channel="Rai Südtirol">
+    <title>Reportage Gesundheit</title>
+    <sub-title>Fibromyalgie - Leben mit ständigen Schmerzen</sub-title>
+    <desc>Als Christine Peterlini im Alter von 27 Jahren beim kleinsten Handgriff am ganzen Körper Schmerzen hatte, wurde sie belächelt. Alle Diagnoseverfahren in den verschiedenen Abteilungen waren zum gleichen Ergebnis gekommen: es ist alles in bester Ordnung. Heute nach 47 Jahren haben die Schmerzen von damals einen Namen: Fibromyalgie, übersetzt Faser-Muskel-Schmerz. Allerdings: Noch immer gibt es wenige handfeste Beweise, weder im Blut noch durch Röntgenaufnahmen für die Erkrankung. Die Ärzte der Rheumaambulanz in Bozen wissen aber, dass es sich um eine Überaktivierung des Schmerzsystems handelt. In Reportage Gesundheit zeigen wir, welche Schmerztherapien Patienten wie Christine Peterlini machen und worauf sie noch zu achten gelernt haben, um mit der Erkrankung zurecht zu kommen.</desc>
+  </programme>
+  <programme start="20261221185100 +0100" stop="20261221185647 +0100" channel="Rai Südtirol">
+    <title>Südtirol Digital</title>
+    <sub-title>Digitale Kulturvermittlung</sub-title>
+    <desc>Wenn historische Bilder plötzlich lebendig werden: Das Südtiroler Unternehmen Temaron nutzt künstliche Intelligenz, um Geschichte neu erlebbar zu machen. Südtirol Digital zeigt, welche Möglichkeiten dadurch für Kultur und Tourismus entstehen und warum der Mensch dabei unverzichtbar bleibt.</desc>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261221202000 +0100" stop="20261221211930 +0100" channel="Rai Südtirol">
+    <title>Kompass</title>
+    <sub-title>Szenen der Kultur</sub-title>
+    <desc>Ein Portrait des Bozner Schauspielers Paolo Tosin, der Brixner Beschwerdechor, über Kindertheater in Südtirol, zu Gast: Martina Oberprantacher von Kunst Meran und Schauspieler Fabian Mair Mitterer. 
+
+Die Stiftung Südtiroler Sparkasse hat, gemeinsam mit Landesdenkmalamt und Hoteliers- und Gastwirteverband (HGV) zum 19. Mal den &quot;Historischen Gastbetrieb des Jahres in Südtirol&quot; ausgezeichnet. Der Preisträger 2027 ist der Ansitz Heufler in Oberrasen.   
+Der in Bozen geborene Schauspieler Paolo Tosin macht sich nichts daraus, die deutsche Sprache nicht fehlerfrei zu beherrschen, er spielt in deutschsprachigen Theatern genauso wie in italienischsprachigen.  
+Das Kindertheater regt die Fantasie an, es ist vor allem analog. Im Dezember gibt es stets viele Möglichkeiten, Theater für Kinder mit Kindern zu besuchen.  
+In der Reihe &quot;Museen und Sammlungen Südtirols&quot; besuchen wir das Kleine Museum Lana und das Naturmuseum in Bozen.   
+Seit drei Jahren gibt es in Brixen einen sogenannten Beschwerdechor, er thematisiert kleinere und größere Missstände auf musikalische Weise. Es moderiert Alexander Lechner.</desc>
+  </programme>
+  <programme start="20261221212000 +0100" stop="20261221215800 +0100" channel="Rai Südtirol">
+    <title>Momentum</title>
+    <sub-title>Ein zweites Leben für Günther Folie Righi</sub-title>
+    <desc>Der Passeirer hatte von klein auf mit Herzproblemen zu kämpfen, doch Aufgeben war für ihn nie eine Option. Günther Folie Righi im Porträt. Als Kind wurde ihm gesagt, dass er seinen 18. Geburtstag möglicherweise nicht erleben würde. Heute ist Günther Folie Righi aus dem Passeiertal 54 Jahre alt. Hinter ihm liegen schwere Schicksalsschläge, zahlreiche Herzoperationen und schließlich eine Herztransplantation im Jahr 2016. Doch Günthers Geschichte handelt nicht nur von Krankheit und Überleben. Sie erzählt von Lebensmut, von Menschen, die ihn auf seinem Weg begleitet haben, und von der Freude, das Leben neu entdecken zu dürfen. 
+In der neuen Folge der Dokumentarreihe &quot;Momentum&quot; begleitet Thomas Vonmetz einen Mann, der trotz aller Rückschläge nie aufgegeben hat und heute sagt: &quot;Aufgeben tut nur die Post.&quot;</desc>
+  </programme>
+  <programme start="20261221221000 +0100" stop="20261221223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261222200000 +0100" stop="20261222202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261222202000 +0100" stop="20261222203500 +0100" channel="Rai Südtirol">
+    <title>Im Fokus</title>
+    <sub-title>Talksendung mit Hannes Senfter</sub-title>
+    <desc>Ein Gast steht im Mittelpunkt. Einmal monatlich geht es um aktuell brisante Themen aus Politik und Gesellschaft, denen sich der jeweilige Studiogast in einem Gespräch stellen muss. Dann steht der jeweilige Gast sprichwörtlich im Fokus der Scheinwerfer von Rai Südtirol.  Moderiert wird die Talksendung von Hannes Senfter.</desc>
+  </programme>
+  <programme start="20261222203500 +0100" stop="20261222204800 +0100" channel="Rai Südtirol">
+    <title>Grüne Begleiter</title>
+    <sub-title>Der Christbaum</sub-title>
+    <desc>Vom Pflanzgarten im Wald bis hin zum festlich geschmückten Baum auf Plätzen und in Stuben - der Christbaum fasziniert Menschen auf der ganzen Welt, egal ob Tanne, Fichte oder Kiefer. Es ist eine uralte Tradition, die Winter-Sonnwende mit grünen Zweigen und Licht zu feiern. Später wurde der Lichterbaum auch vom Christentum aufgenommen. Seit dem 19. Jahrhundert ist er das Herzstück eines jeden Weihnachtsfests und gilt als Sinnbild für Familie und Gemeinschaft.
+Christbäume sind heute beliebt wie nie zuvor: Nicht nur die gezüchteten Nordmann-Tannen, sondern auch andere Baumarten werden in ein romantisches Weihnachtsmärchen verwandelt.</desc>
+  </programme>
+  <programme start="20261222221000 +0100" stop="20261222223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261223200000 +0100" stop="20261223202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261223202000 +0100" stop="20261223205158 +0100" channel="Rai Südtirol">
+    <title>Nachwuchs für das Kunsthandwerk</title>
+    <sub-title/>
+    <desc>Das Kunsthandwerk spielt in Gröden seit Jahrhunderten eine zentrale Rolle. Doch heute fehlt der Nachwuchs. Deshalb organisiert der Verein Lia La Vëta verschiedene Projekte, um junge Menschen zu motivieren. 
+
+In Gröden gibt es auch heute noch viele Betriebe, die im Bereich der Holzbildhauerei tätig sind. Doch seit einigen Jahren entscheiden sich immer weniger junge Leute dafür, beruflich in diese Richtung zu gehen. Genau deshalb hat sich der Verein Lia La Vëta zum Ziel gesetzt, wieder mehr Nachwuchs für dieses kreative Wirkungsfeld zu begeistern. Die Filmemacher Claudia Bosch und Hans Peter Karbon werfen in ihrer Dokumentation einen Blick auf die wichtige Tätigkeit des Vereins Lia La Vëta.</desc>
+  </programme>
+  <programme start="20261223221000 +0100" stop="20261223223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261224200000 +0100" stop="20261224202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261224202000 +0100" stop="20261224205300 +0100" channel="Rai Südtirol">
+    <title>Mein schönstes Weihnachten</title>
+    <sub-title/>
+    <desc>Was macht Weihnachten unvergesslich? Der Duft von frisch gebackenen Keksen, eine alte handgeschnitzte Krippe, vertraute Rituale oder das Zusammensein mit der Familie? 
+  
+In der Weihnachtsreportage &quot;Mein schönstes Weihnachten&quot; begegnen wir Menschen, die erzählen, was das Fest für sie besonders macht. Mit dabei ist die Südtiroler Food-Influencerin und Kochbuchautorin Barbara Prantl. Sie backt mit ihrer Tochter ein Lebkuchenhaus, das sie an ihre eigene Kindheit und ihre Großmutter erinnert. Denn für Barbara sind es gerade solche Traditionen und gemeinsamen Momente, die Weihnachten seinen besonderen Zauber verleihen. 
+Die Reportage erzählt auch von Krippenfiguren aus Gröden, Erinnerungsstücken, die über Generationen weitergegeben werden, aber auch von alljährlichen Weihnachtstraditionen und den Erwartungen an das perfekte Fest.</desc>
+  </programme>
+  <programme start="20261224221000 +0100" stop="20261224223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261225100000 +0100" stop="20261225111000 +0100" channel="Rai Südtirol">
+    <title>Pontifikalamt am Weihnachtstag mit Bischof Ivo Muser</title>
+    <sub-title/>
+    <desc>Live in Hörfunk und Fernsehen aus dem Bozner Dom. Bischof Ivo Muser zelebriert das dreisprachige Pontifikalamt am Christtag im Dom zu Bozen und möchte den Gläubigen die Weihnachtsbotschaft überbringen. Das Hochamt wird musikalisch umrahmt von Domorchester und Domchor unter der Leitung von Domkapellmeister Tobias Chizzali. Es erklingt die Missa in A von César Franck: Solisten: Stefanie Steger - Sopran, Georg Hasler - Tenor, Michael Feichter - Bass. Organistin ist Johanna Feichter.</desc>
+  </programme>
+  <programme start="20261225180000 +0100" stop="20261225183300 +0100" channel="Rai Südtirol">
+    <title>Mein schönstes Weihnachten</title>
+    <sub-title/>
+    <desc>Was macht Weihnachten unvergesslich? Der Duft von frisch gebackenen Keksen, eine alte handgeschnitzte Krippe, vertraute Rituale oder das Zusammensein mit der Familie? 
+  
+In der Weihnachtsreportage &quot;Mein schönstes Weihnachten&quot; begegnen wir Menschen, die erzählen, was das Fest für sie besonders macht. Mit dabei ist die Südtiroler Food-Influencerin und Kochbuchautorin Barbara Prantl. Sie backt mit ihrer Tochter ein Lebkuchenhaus, das sie an ihre eigene Kindheit und ihre Großmutter erinnert. Denn für Barbara sind es gerade solche Traditionen und gemeinsamen Momente, die Weihnachten seinen besonderen Zauber verleihen. 
+Die Reportage erzählt auch von Krippenfiguren aus Gröden, Erinnerungsstücken, die über Generationen weitergegeben werden, aber auch von alljährlichen Weihnachtstraditionen und den Erwartungen an das perfekte Fest.</desc>
+  </programme>
+  <programme start="20261225183300 +0100" stop="20261225185120 +0100" channel="Rai Südtirol">
+    <title>Musikalische Weihnachten</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261225185100 +0100" stop="20261225185920 +0100" channel="Rai Südtirol">
+    <title>Sport-Kids</title>
+    <sub-title>Eisstockschießen</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20261225200000 +0100" stop="20261225202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261225202000 +0100" stop="20261225204800 +0100" channel="Rai Südtirol">
+    <title>Aktion Sternsingen 2027</title>
+    <sub-title>Bildung für Kinder in Kenia</sub-title>
+    <desc>Matthias und Yannik Mair von der Katholischen Jungschar Südtirols besuchen Kinder in einem Slum in Nairobi, die dringend ein neues Schulgebäude benötigen. Dies ist nur eines von vielen Hilfsprojekten. 
+
+Jedes Jahr unterstützt die Aktion Sternsingen der Katholischen Jungschar Südtirols über 100 Projekte weltweit, die Kindern Schutz, Bildung und Zukunft ermöglichen. Für die heurige Aktion führt der Weg nach Nairobi, in die Hauptstadt Kenias. Hier hat Sr. Lydia Pardeller aus Deutschnofen vor 30 Jahren inmitten des Slums von Korogocho ein Schulprojekt aufgebaut. Seitdem werden hier täglich über 1000 Kinder betreut. Sie erhalten ein warmes Mittagessen und haben auch die Möglichkeit eine Schule zu besuchen. Nach dem Tod von Sr. Lydia führt ihre Mitschwester Pauline das Projekt gut weiter. Mithilfe vom Land Südtirol und dem Missionsamt unserer Diözese wurden hier schon mehrere Projekte realisiert. Die Schule in der Nähe eines kleinen Baches wurde von den Wassermassen weggerissen und soll nun an einer sicheren Stelle wieder neu aufgebaut werden.</desc>
+  </programme>
+  <programme start="20261225204800 +0100" stop="20261225213304 +0100" channel="Rai Südtirol">
+    <title>Sisis Erben</title>
+    <sub-title/>
+    <desc>Der Dokumentarfilm von Martin Koddenberg räumt mit dem romantischen Mythos der Sissi-Filme der 1950er-Jahre auf und beleuchtet das oft angespannte Verhältnis zwischen Kaiserin Elisabeth und ihren vier Kindern.  
+Statt sich um ihre Familie zu kümmern, stellt Sisi zeitlebens ihre eigenen Interessen, Reisen und ihren Schönheitskult in den Vordergrund. Während die älteste Tochter Sophie bereits im Kleinkindalter auf einer Ungarnreise stirbt, wachsen Gisela und Thronfolger Rudolf weitgehend ohne mütterliche Nähe und unter der strengen Erziehung der Großmutter am Wiener Hof auf. Kronprinz Rudolf zerbricht schließlich am enormen Druck seiner Rolle und begeht in Mayerling Suizid.  
+Nur die jüngste Tochter Marie Valerie, das sogenannte &quot;ungarische Kind&quot;, wird von der Kaiserin mit erdrückender Zuneigung überhäuft, von der sie sich nur mühsam lösen kann. Anhand von Briefen, Tagebüchern, Experteninterviews und szenischen Nachstellungen macht der Film die emotionale Kälte hinter den Mauern des Wiener Hofes greifbar und zeigt, wie Sisis exzentrisches Erbe das Leben ihrer Enkel und Urenkel bis ins 20. Jahrhundert prägte.</desc>
+  </programme>
+  <programme start="20261225213300 +0100" stop="20261225215324 +0100" channel="Rai Südtirol">
+    <title>Josef Gasser (1873-1957)</title>
+    <sub-title/>
+    <desc>&quot;Ich bin 100 Jahre zu spät geboren&quot; - das sagte der Musiker und Komponist Josef Gasser über sich und sein Werk. Er war kein experimenteller Komponist, sondern liebte die traditionellen Harmonien, was man ihm manchmal zum Vorwurf machte. Filmemacherin Verena Gruber mit einem Filmporträt, das nicht nur sein Leben und Wirken näherbringt, sondern auch seine Musik.</desc>
+  </programme>
+  <programme start="20261225221000 +0100" stop="20261225223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261226180000 +0100" stop="20261226185900 +0100" channel="Rai Südtirol">
+    <title>Kompass</title>
+    <sub-title>Szenen der Kultur</sub-title>
+    <desc>Ein Portrait des Bozner Schauspielers Paolo Tosin, der Brixner Beschwerdechor, über Kindertheater in Südtirol, zu Gast: Martina Oberprantacher von Kunst Meran und Schauspieler Fabian Mair Mitterer. Die Stiftung Südtiroler Sparkasse hat, gemeinsam mit Landesdenkmalamt und Hoteliers- und Gastwirteverband (HGV) zum 19. Mal den &quot;Historischen Gastbetrieb des Jahres in Südtirol&quot; ausgezeichnet. Der Preisträger 2027 ist der Ansitz Heufler in Oberrasen.   
+Der in Bozen geborene Schauspieler Paolo Tosin macht sich nichts daraus, die deutsche Sprache nicht fehlerfrei zu beherrschen, er spielt in deutschsprachigen Theatern genauso wie in italienischsprachigen.  
+Das Kindertheater regt die Fantasie an, es ist vor allem analog. Im Dezember gibt es stets viele Möglichkeiten, Theater für Kinder mit Kindern zu besuchen.  
+In der Reihe &quot;Museen und Sammlungen Südtirols&quot; besuchen wir das Kleine Museum Lana und das Naturmuseum in Bozen.   
+Seit drei Jahren gibt es in Brixen einen sogenannten Beschwerdechor, er thematisiert kleinere und größere Missstände auf musikalische Weise. Es moderiert Alexander Lechner.</desc>
+  </programme>
+  <programme start="20261226200000 +0100" stop="20261226202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261226202000 +0100" stop="20261226202400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Alfred E. Mair</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261226202400 +0100" stop="20261226205330 +0100" channel="Rai Südtirol">
+    <title>Willkommen</title>
+    <sub-title>Sehen.entdecken.genießen</sub-title>
+    <desc>Anna Mair Hölzl erhält Auszeichnung &quot;Pionierin des Jahres 2026&quot;. Gütesiegel für Fisch aus Südtirol. Einheimische Lebensmittel erfolgreich in der Gastronomie einsetzen.  
+
+Anna Mair Hölzl vom Hotel Hohenwart in Schenna wurde Anfang November von der Vereinigung Südtiroler Gastwirtinnen zur &quot;Pionierin des Jahres 2026&quot; gekürt. Mit 90 Jahren blickt sie auf sieben Jahrzehnte Südtiroler Tourismusgeschichte zurück.  
+Seit Kurzem gibt es für Fisch aus Südtirol ein eigenes Gütesiegel. IDM Südtirol startet mit drei Herstellern. Das Qualitätszeichen regelt Herkunft, Aufzucht, Verarbeitung und Vermarktung. Wir zeigen, was das für Wirt:innen und ihre Gäste bedeutet.  
+Regionale Lebensmittel liegen im Trend. Doch wie können Hotels und Restaurants damit auch wirtschaftlich erfolgreich sein? Ein Beratungsprogramm unterstützt Südtiroler Gastronomiebetriebe dabei, heimische Produkte gezielt einzusetzen.</desc>
+  </programme>
+  <programme start="20261226205400 +0100" stop="20261226212200 +0100" channel="Rai Südtirol">
+    <title>Aktion Sternsingen 2027</title>
+    <sub-title>Bildung für Kinder in Kenia</sub-title>
+    <desc>Matthias und Yannik Mair von der Katholischen Jungschar Südtirols besuchen Kinder in einem Slum in Nairobi, die dringend ein neues Schulgebäude benötigen. Dies ist nur eines von vielen Hilfsprojekten. Jedes Jahr unterstützt die Aktion Sternsingen der Katholischen Jungschar Südtirols über 100 Projekte weltweit, die Kindern Schutz, Bildung und Zukunft ermöglichen. Für die heurige Aktion führt der Weg nach Nairobi, in die Hauptstadt Kenias. Hier hat Sr. Lydia Pardeller aus Deutschnofen vor 30 Jahren inmitten des Slums von Korogocho ein Schulprojekt aufgebaut. Seitdem werden hier täglich über 1000 Kinder betreut. Sie erhalten ein warmes Mittagessen und haben auch die Möglichkeit eine Schule zu besuchen. Nach dem Tod von Sr. Lydia führt ihre Mitschwester Pauline das Projekt gut weiter. Mithilfe vom Land Südtirol und dem Missionsamt unserer Diözese wurden hier schon mehrere Projekte realisiert. Die Schule in der Nähe eines kleinen Baches wurde von den Wassermassen weggerissen und soll nun an einer sicheren Stelle wieder neu aufgebaut werden.</desc>
+  </programme>
+  <programme start="20261226221000 +0100" stop="20261226223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
