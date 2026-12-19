@@ -4,43 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261218180000 +0100" stop="20261218183800 +0100" channel="Rai Südtirol">
-    <title>Momentum</title>
-    <sub-title>Andrea Mair - Was bleibt, ist Liebe </sub-title>
-    <desc>Wie lebt man weiter, wenn sich das eigene Leben von einem Tag auf den anderen für immer verändert? Andrea Mair aus Rodeneck kennt diese Frage nur zu gut. Im Sommer 2019 verliert sie ihre 17-jährige Tochter Miri bei einem Verkehrsunfall. Ein Schicksalsschlag, der ihr Leben in ein &quot;Vorher&quot; und ein &quot;Nachher&quot; teilt. In der neuen Folge von Momentum erzählt Andrea mit großer Offenheit von ihrer Trauer, von Erinnerungen, die bis heute Kraft geben, und von ihrem Weg zurück ins Leben. Gemeinsam mit ihrem Partner Ewald, ihrer Schwester Petra und an Orten, die für sie eine besondere Bedeutung haben, blickt sie auf eine Geschichte, die tief berührt. Heute arbeitet Andrea im Kinderdorf in Brixen und begleitet dort Kinder in schwierigen Lebenssituationen. Sie hat ein Buch geschrieben, hält Lesungen und spricht mit Menschen, die selbst Verluste erlebt haben. Dabei zeigt sie, dass Trauer und Hoffnung kein Widerspruch sein müssen. Es ist eine Reise durch Schmerz, Liebe und die Kraft, trotz allem wieder nach vorne zu schauen. Ein bewegendes Porträt über Verlust, Hoffnung und die Erkenntnis, dass Liebe den Tod überdauern kann. Denn manchmal bleibt am Ende genau das, was am Anfang schon da war: Liebe.</desc>
-  </programme>
-  <programme start="20261218183800 +0100" stop="20261218185230 +0100" channel="Rai Südtirol">
-    <title>SportZeit</title>
-    <sub-title/>
-    <desc>Die SportZeit berichtet diesmal unter anderem vom diesjährigen internationalen 4-Länder-Vergleichskampf der Skikids in Schöneben am Reschen. Kleine Skichampions aus Deutschland, Österreich, der Schweiz und Italien messen sich zwischen den Torstangen im Obervinschger Skigebiet, um bereits am Anfang der Wintersportsaison eine interessante Standortbestimmung vorzunehmen. Kompakte Sportnews der Woche und die nächsten Sporttermine in Südtirol vervollständigen das Programm.</desc>
-  </programme>
-  <programme start="20261218185200 +0100" stop="20261218185811 +0100" channel="Rai Südtirol">
-    <title>Südtirol Digital</title>
-    <sub-title>Digitalisierung beim Bauen</sub-title>
-    <desc>Die Baubranche verändert sich: Arbeitsabläufe werden vernetzter, Informationen schneller verfügbar und Gebäude zunehmend am Computer geplant. Südtirol Digital zeigt, wie BIM diese Entwicklung vorantreibt und wo noch Herausforderungen liegen.</desc>
-  </programme>
-  <programme start="20261218200000 +0100" stop="20261218202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261218202000 +0100" stop="20261218210442 +0100" channel="Rai Südtirol">
-    <title>Ignaz Vinzenz Zingerle</title>
-    <sub-title>Auf den Spuren der Sagen und der Geschichte Tirols</sub-title>
-    <desc>Ignaz Vinzenz Zingerle aus Meran war der prägende Tiroler Sagenforscher, Germanisten und Volkskundlern des 19. Jahrhunderts. 
-
-Über 1000 Sagen hat er vor dem Vergessen bewahrt. Der Erhalt von Kunst- und Baudenkmälern war ihm wichtig. Und als Germanist, so wie als Freund der Gebrüder Grimm, erforschte er die Wurzeln der deutschen Hochsprache. Ignaz Vinzenz Zingerle - Auf den Spuren der Sagen und der Geschichte Tirols. Der Dokumentarfilm von Christoph Wieser.</desc>
-  </programme>
-  <programme start="20261218210500 +0100" stop="20261218215940 +0100" channel="Rai Südtirol">
-    <title>Faszination Krippen</title>
-    <sub-title/>
-    <desc>Geschichten von Figurenschnitzern und Krippenbauern In Südtirol findet man nicht nur zahlreiche Holzbildhauer und Krippenbauer, sondern auch interessante Sammlungen, teils sogar eigene Krippenmuseen, die nicht nur Weihnachtskrippen verschiedenster Art, sondern auch Passionskrippen präsentieren, und greifbar vor Augen führen, welch unterschiedliche Materialien dabei zum Einsatz kommen können. Die stilistische Vielfalt an Krippen ist enorm, genauso die Kreativität, mit der ihre Schöpfer ans Werk gehen und die Betrachter damit immer wieder aufs Neue faszinieren. So findet man traditionelle, aber auch moderne Krippen, Alpenländische ebenso wie Orientalische. Filmemacherin Claudia Bosch beschäftigt sich in ihrer Dokumentation mit unterschiedlichen Krippenbegeisterten und deren vielfältiger Passion.</desc>
-  </programme>
-  <programme start="20261218221000 +0100" stop="20261218223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261219180000 +0100" stop="20261219182946 +0100" channel="Rai Südtirol">
     <title>Erlebnis Südtirol</title>
     <sub-title>Made in Südtirol: Visuelle Gestaltung</sub-title>
@@ -282,6 +245,37 @@ Regionale Lebensmittel liegen im Trend. Doch wie können Hotels und Restaurants 
     <desc>Matthias und Yannik Mair von der Katholischen Jungschar Südtirols besuchen Kinder in einem Slum in Nairobi, die dringend ein neues Schulgebäude benötigen. Dies ist nur eines von vielen Hilfsprojekten. Jedes Jahr unterstützt die Aktion Sternsingen der Katholischen Jungschar Südtirols über 100 Projekte weltweit, die Kindern Schutz, Bildung und Zukunft ermöglichen. Für die heurige Aktion führt der Weg nach Nairobi, in die Hauptstadt Kenias. Hier hat Sr. Lydia Pardeller aus Deutschnofen vor 30 Jahren inmitten des Slums von Korogocho ein Schulprojekt aufgebaut. Seitdem werden hier täglich über 1000 Kinder betreut. Sie erhalten ein warmes Mittagessen und haben auch die Möglichkeit eine Schule zu besuchen. Nach dem Tod von Sr. Lydia führt ihre Mitschwester Pauline das Projekt gut weiter. Mithilfe vom Land Südtirol und dem Missionsamt unserer Diözese wurden hier schon mehrere Projekte realisiert. Die Schule in der Nähe eines kleinen Baches wurde von den Wassermassen weggerissen und soll nun an einer sicheren Stelle wieder neu aufgebaut werden.</desc>
   </programme>
   <programme start="20261226221000 +0100" stop="20261226223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261227200000 +0100" stop="20261227202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau mit Sport</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261227202000 +0100" stop="20261227204930 +0100" channel="Rai Südtirol">
+    <title>Campus</title>
+    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
+    <desc>Wiederverwertbare Holzbausysteme, digitalisierte Akten zur Option, mögliche Folgen eines Pumpspeicher-Kraftwerks in Ulten auf Wirtschaft und Verkehr, die Erstellung von Wetterprognosen. 
+
+In dieser Ausgabe besuchen wir das Holzbauunternehmen Rothoblaas, das das Konzept des Design for Disassembly umsetzt. In der Baubranche wird die Frage immer wichtiger - wie können Baumaterialien recycelt und wiederverwendet werden? Das Unternehmen hat nun Bausysteme entwickelt, die wieder verwendet werden können. 
+Ein weiterer Beitrag beschäftigt sich mit der Option 1939. Damals musste sich die Südtiroler Bevölkerung entscheiden - entweder im Land bleiben oder ins Deutsche Reich auswandern. Forschenden der Freien Universität Bozen und der Wirtschaftsuniversität in Wien stehen erstmals sämtliche Optionsakten digitalisiert zur Verfügung, eine willkommene Quelle vertiefender Forschung. 
+In St. Walburg im Ultental plant die Landesenergie-Gesellschaft Alperia gerade ein Pumpspeicher-Kraftwerk. Das soll saubere Energie speichern, sodass man sie später nutzen kann. Die Bauarbeiten würden 5 Jahre dauern. Welche Folgen hat das für die Wirtschaft, für den Tourismus und den Verkehr in der Gegend? Genau diesen Fragen sind Forschende an der Freien Universität Bozen nachgegangen und haben versucht, erste Antworten zu finden. 
+Im Studiogespräch erklärt Michela Munari, Direktorin des Landesamtes für Meteorologie und Lawinenwarnung, wie Wetterprognosen entstehen.</desc>
+  </programme>
+  <programme start="20261227205000 +0100" stop="20261227205400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Alfred E. Mair</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261227205400 +0100" stop="20261227213730 +0100" channel="Rai Südtirol">
+    <title>Durch den Lungau</title>
+    <sub-title/>
+    <desc>Der Dokumentarfilm von Alfred Ninaus porträtiert das winterliche Leben von sechs Bergbauernfamilien in Tamsweg, Tweng und Lessach im Südosten des Bundesland Salzburg. Auf über 1.400 Metern führt Martina Brugger mit ihrem 80-jährigen Vater den höchstgelegenen Hof Salzburgs, während Familie Kaml einen 500 Jahre alten Betrieb samt Sägewerk bewirtschaftet und Familie Edler den Hof an die nächste Generation übergibt. 
+Am Lasaberg bei Tamsweg arbeitet der junge Martin Planitzer gemeinsam mit Mutter und Großmutter, und auf dem Tonihof betreibt Familie Schitter Mutterkuhhaltung sowie das traditionelle Backen der Lungauer Krapfen. Abgerundet wird das Bild durch Gertraud Lerchner und Matthias Jesner in Lessach, die einen denkmalgeschützten Hof samt Gasthaus führen und so wie alle porträtierten Familien alte Handwerkskunst und winterliche Traditionen bewahren.</desc>
+  </programme>
+  <programme start="20261227221000 +0100" stop="20261227223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
