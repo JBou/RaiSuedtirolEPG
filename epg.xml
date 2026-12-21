@@ -4,26 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261220200000 +0100" stop="20261220202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau mit Sport</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261220202000 +0100" stop="20261220210427 +0100" channel="Rai Südtirol">
-    <title>Weihnachten - Reportage</title>
-    <sub-title>Krippen, Bäume, Licht</sub-title>
-    <desc>Weihnachten: Unsere Reportage stellt Frauen und Männer vor, die an Weihnachten besonders gefordert sind. Dekorateure und Konditoren, Helfer der Vinzenzgemeinschaft und Sänger. Florian Pircher gestaltet Schaufenster, Bühnen und Märkte, der Gastwirt Walter Wiesthaler bemüht sich um einen besonderen Weihnachtsmarkt - und bei Konditorin Sieglinde Pircher herrscht Hochbetrieb. Paul Gartner aus Luttach lädt in sein bemerkenswertes Krippenmuseum ein. Wo die Christbäume wachsen und warum wir uns Bäume in die Stube stellen, wissen die Brüder Vieider und Helmuth Hofer vom Weinreichhof in Marling. Bei all der Geschäftigkeit wird oft vergessen, dass nicht jeder feiern kann. Die Brüder und Schwestern der Südtiroler Vinzenzgemeinschaft arbeiten freiwillig in der Kleiderkammer, um Bedürftige zu unterstützen. In seiner Reportage hat Andreas Niederkofler auch Bilder und Musik aus der Pfarrkirche Bruneck eingefangen.</desc>
-  </programme>
-  <programme start="20261220210400 +0100" stop="20261220210800 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Manuela Unterthiner</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261220221000 +0100" stop="20261220223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261221180000 +0100" stop="20261221182800 +0100" channel="Rai Südtirol">
     <title>Zipp TV-Kinderfernsehen</title>
     <sub-title>Weihnachtsbaumaktion in der Wildnisschule</sub-title>
