@@ -4,49 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261221180000 +0100" stop="20261221182800 +0100" channel="Rai Südtirol">
-    <title>Zipp TV-Kinderfernsehen</title>
-    <sub-title>Weihnachtsbaumaktion in der Wildnisschule</sub-title>
-    <desc>Was wäre Weihnachten ohne Christbaum? Die Zipp-Reporter besuchen die Wildnisschule &quot;Wurzel&quot;, wo einige junge Fichten darauf warten, als Weihnachtsbaum ein neues Zuhause zu finden. Die Bäume wurden zuvor von der Forstbehörde ausgewählt und zum Schneiden freigegeben. Gemeinsam mit anderen Kindern machen sich die Zipp-Reporter auf die Suche nach ihrem ganz besonderen Weihnachtsbaum. Dabei geht es nicht nur ums Aussuchen, sondern auch darum, den Baum und die Natur bewusst wahrzunehmen. Anschließend wärmen sich alle am Lagerfeuer auf, wo sie das mitgebrachte Essen grillen können.  
-Danach gibt es eine Adventsgeschichte und einen Lesetipp &quot;Kuhnigunde und die magischen Rauhnächte&quot;.</desc>
-  </programme>
-  <programme start="20261221182800 +0100" stop="20261221185116 +0100" channel="Rai Südtirol">
-    <title>Reportage Gesundheit</title>
-    <sub-title>Fibromyalgie - Leben mit ständigen Schmerzen</sub-title>
-    <desc>Als Christine Peterlini im Alter von 27 Jahren beim kleinsten Handgriff am ganzen Körper Schmerzen hatte, wurde sie belächelt. Alle Diagnoseverfahren in den verschiedenen Abteilungen waren zum gleichen Ergebnis gekommen: es ist alles in bester Ordnung. Heute nach 47 Jahren haben die Schmerzen von damals einen Namen: Fibromyalgie, übersetzt Faser-Muskel-Schmerz. Allerdings: Noch immer gibt es wenige handfeste Beweise, weder im Blut noch durch Röntgenaufnahmen für die Erkrankung. Die Ärzte der Rheumaambulanz in Bozen wissen aber, dass es sich um eine Überaktivierung des Schmerzsystems handelt. In Reportage Gesundheit zeigen wir, welche Schmerztherapien Patienten wie Christine Peterlini machen und worauf sie noch zu achten gelernt haben, um mit der Erkrankung zurecht zu kommen.</desc>
-  </programme>
-  <programme start="20261221185100 +0100" stop="20261221185647 +0100" channel="Rai Südtirol">
-    <title>Südtirol Digital</title>
-    <sub-title>Digitale Kulturvermittlung</sub-title>
-    <desc>Wenn historische Bilder plötzlich lebendig werden: Das Südtiroler Unternehmen Temaron nutzt künstliche Intelligenz, um Geschichte neu erlebbar zu machen. Südtirol Digital zeigt, welche Möglichkeiten dadurch für Kultur und Tourismus entstehen und warum der Mensch dabei unverzichtbar bleibt.</desc>
-  </programme>
-  <programme start="20261221200000 +0100" stop="20261221202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261221202000 +0100" stop="20261221211930 +0100" channel="Rai Südtirol">
-    <title>Kompass</title>
-    <sub-title>Szenen der Kultur</sub-title>
-    <desc>Ein Portrait des Bozner Schauspielers Paolo Tosin, der Brixner Beschwerdechor, über Kindertheater in Südtirol, zu Gast: Martina Oberprantacher von Kunst Meran und Schauspieler Fabian Mair Mitterer. 
-
-Die Stiftung Südtiroler Sparkasse hat, gemeinsam mit Landesdenkmalamt und Hoteliers- und Gastwirteverband (HGV) zum 19. Mal den &quot;Historischen Gastbetrieb des Jahres in Südtirol&quot; ausgezeichnet. Der Preisträger 2027 ist der Ansitz Heufler in Oberrasen.   
-Der in Bozen geborene Schauspieler Paolo Tosin macht sich nichts daraus, die deutsche Sprache nicht fehlerfrei zu beherrschen, er spielt in deutschsprachigen Theatern genauso wie in italienischsprachigen.  
-Das Kindertheater regt die Fantasie an, es ist vor allem analog. Im Dezember gibt es stets viele Möglichkeiten, Theater für Kinder mit Kindern zu besuchen.  
-In der Reihe &quot;Museen und Sammlungen Südtirols&quot; besuchen wir das Kleine Museum Lana und das Naturmuseum in Bozen.   
-Seit drei Jahren gibt es in Brixen einen sogenannten Beschwerdechor, er thematisiert kleinere und größere Missstände auf musikalische Weise. Es moderiert Alexander Lechner.</desc>
-  </programme>
-  <programme start="20261221212000 +0100" stop="20261221215800 +0100" channel="Rai Südtirol">
-    <title>Momentum</title>
-    <sub-title>Ein zweites Leben für Günther Folie Righi</sub-title>
-    <desc>Der Passeirer hatte von klein auf mit Herzproblemen zu kämpfen, doch Aufgeben war für ihn nie eine Option. Günther Folie Righi im Porträt. Als Kind wurde ihm gesagt, dass er seinen 18. Geburtstag möglicherweise nicht erleben würde. Heute ist Günther Folie Righi aus dem Passeiertal 54 Jahre alt. Hinter ihm liegen schwere Schicksalsschläge, zahlreiche Herzoperationen und schließlich eine Herztransplantation im Jahr 2016. Doch Günthers Geschichte handelt nicht nur von Krankheit und Überleben. Sie erzählt von Lebensmut, von Menschen, die ihn auf seinem Weg begleitet haben, und von der Freude, das Leben neu entdecken zu dürfen. 
-In der neuen Folge der Dokumentarreihe &quot;Momentum&quot; begleitet Thomas Vonmetz einen Mann, der trotz aller Rückschläge nie aufgegeben hat und heute sagt: &quot;Aufgeben tut nur die Post.&quot;</desc>
-  </programme>
-  <programme start="20261221221000 +0100" stop="20261221223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261222200000 +0100" stop="20261222202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
