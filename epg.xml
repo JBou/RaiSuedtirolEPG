@@ -4,23 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261223200000 +0100" stop="20261223202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261223202000 +0100" stop="20261223205158 +0100" channel="Rai Südtirol">
-    <title>Nachwuchs für das Kunsthandwerk</title>
-    <sub-title/>
-    <desc>Das Kunsthandwerk spielt in Gröden seit Jahrhunderten eine zentrale Rolle. Doch heute fehlt der Nachwuchs. Deshalb organisiert der Verein Lia La Vëta verschiedene Projekte, um junge Menschen zu motivieren. 
-
-In Gröden gibt es auch heute noch viele Betriebe, die im Bereich der Holzbildhauerei tätig sind. Doch seit einigen Jahren entscheiden sich immer weniger junge Leute dafür, beruflich in diese Richtung zu gehen. Genau deshalb hat sich der Verein Lia La Vëta zum Ziel gesetzt, wieder mehr Nachwuchs für dieses kreative Wirkungsfeld zu begeistern. Die Filmemacher Claudia Bosch und Hans Peter Karbon werfen in ihrer Dokumentation einen Blick auf die wichtige Tätigkeit des Vereins Lia La Vëta.</desc>
-  </programme>
-  <programme start="20261223221000 +0100" stop="20261223223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261224200000 +0100" stop="20261224202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
