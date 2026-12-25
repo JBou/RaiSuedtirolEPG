@@ -4,24 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261224200000 +0100" stop="20261224202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261224202000 +0100" stop="20261224205300 +0100" channel="Rai Südtirol">
-    <title>Mein schönstes Weihnachten</title>
-    <sub-title/>
-    <desc>Was macht Weihnachten unvergesslich? Der Duft von frisch gebackenen Keksen, eine alte handgeschnitzte Krippe, vertraute Rituale oder das Zusammensein mit der Familie? 
-  
-In der Weihnachtsreportage &quot;Mein schönstes Weihnachten&quot; begegnen wir Menschen, die erzählen, was das Fest für sie besonders macht. Mit dabei ist die Südtiroler Food-Influencerin und Kochbuchautorin Barbara Prantl. Sie backt mit ihrer Tochter ein Lebkuchenhaus, das sie an ihre eigene Kindheit und ihre Großmutter erinnert. Denn für Barbara sind es gerade solche Traditionen und gemeinsamen Momente, die Weihnachten seinen besonderen Zauber verleihen. 
-Die Reportage erzählt auch von Krippenfiguren aus Gröden, Erinnerungsstücken, die über Generationen weitergegeben werden, aber auch von alljährlichen Weihnachtstraditionen und den Erwartungen an das perfekte Fest.</desc>
-  </programme>
-  <programme start="20261224221000 +0100" stop="20261224223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261225100000 +0100" stop="20261225111000 +0100" channel="Rai Südtirol">
     <title>Pontifikalamt am Weihnachtstag mit Bischof Ivo Muser</title>
     <sub-title/>
@@ -139,6 +121,185 @@ Im Studiogespräch erklärt Michela Munari, Direktorin des Landesamtes für Mete
 Am Lasaberg bei Tamsweg arbeitet der junge Martin Planitzer gemeinsam mit Mutter und Großmutter, und auf dem Tonihof betreibt Familie Schitter Mutterkuhhaltung sowie das traditionelle Backen der Lungauer Krapfen. Abgerundet wird das Bild durch Gertraud Lerchner und Matthias Jesner in Lessach, die einen denkmalgeschützten Hof samt Gasthaus führen und so wie alle porträtierten Familien alte Handwerkskunst und winterliche Traditionen bewahren.</desc>
   </programme>
   <programme start="20261227221000 +0100" stop="20261227223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261228180000 +0100" stop="20261228182800 +0100" channel="Rai Südtirol">
+    <title>Zipp TV-Kinderfernsehen</title>
+    <sub-title>Sternsinger-Aktion 2027</sub-title>
+    <desc>In diesen Tagen ziehen die Sternsinger von Haus zu Haus und sammeln Spenden.  
+Heuer werden wieder einige Bildungsprojekte unterstützt: Im Film besuchen zwei Vertreter der Südtiroler Jungschar eine Schulgemeinschaft in einem Slum in Nairobi. Alle warten schon sehnsüchtig auf das neue Schulgebäude.</desc>
+  </programme>
+  <programme start="20261228182800 +0100" stop="20261228185923 +0100" channel="Rai Südtirol">
+    <title>Nachwuchs für das Kunsthandwerk</title>
+    <sub-title/>
+    <desc>Das Kunsthandwerk spielt in Gröden seit Jahrhunderten eine zentrale Rolle. Doch heute fehlt der Nachwuchs. Deshalb organisiert der Verein Lia La Vëta verschiedene Projekte, um junge Menschen zu motivieren. In Gröden gibt es auch heute noch viele Betriebe, die im Bereich der Holzbildhauerei tätig sind. Doch seit einigen Jahren entscheiden sich immer weniger junge Leute dafür, beruflich in diese Richtung zu gehen. Genau deshalb hat sich der Verein Lia La Vëta zum Ziel gesetzt, wieder mehr Nachwuchs für dieses kreative Wirkungsfeld zu begeistern. Die Filmemacher Claudia Bosch und Hans Peter Karbon werfen in ihrer Dokumentation einen Blick auf die wichtige Tätigkeit des Vereins Lia La Vëta.</desc>
+  </programme>
+  <programme start="20261228200000 +0100" stop="20261228202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261228202000 +0100" stop="20261228211500 +0100" channel="Rai Südtirol">
+    <title>Bröseljäger</title>
+    <sub-title>Freiwillige im Kampf gegen Verschwendung</sub-title>
+    <desc>Täglich landen einwandfreie Lebensmittel im Müll. Gleichzeitig gibt es immer mehr Menschen, für die eine tägliche Mahlzeit selbstverständlich ist. Genau da setzen die Bröseljäger an. 
+
+Was 2013 in Bozen mit wenigen Freiwilligen begann, ist heute ein erfolgreiches Netzwerk gegen Lebensmittelverschwendung und für gelebte Solidarität. Die Helfer:innen sammeln überschüssige Lebensmittel und pharmazeutische Produkte und bringen sie dorthin, wo sie gebraucht werden.  
+Der Dokumentarfilm erzählt die Geschichte dieser Initiative von ihren Anfängen bis heute. Er begleitet die Menschen hinter dem Projekt und zeigt, wie das Netzwerk funktioniert.   
+&quot;Bröseljäger&quot; ist ein Film über Verschwendung und Armut - vor allem aber über Menschen, die nicht lange darüber reden, sondern etwas dagegen tun.</desc>
+  </programme>
+  <programme start="20261228211500 +0100" stop="20261228215900 +0100" channel="Rai Südtirol">
+    <title>Stillstand - Ein Tag ohne Migration</title>
+    <sub-title/>
+    <desc>Ohne sie läuft's in Südtirol nicht mehr: die Ausländer. Denken wir sie uns für einen Tag weg - was passiert dann? Stillstand. Welche Verantwortung haben wir für die Menschen, die für uns arbeiten? Regisseurin Audrey Schwarz hat aus der Idee ein beeindruckendes Szenario für Industrie, Pflege, Hotellerie, Bau- und Landwirtschaft und Handel entwickelt, der Titel ihrer Reportage klingt nach Fazit: &quot;Stillstand&quot;. Rechnen wir den Tag auf Jahre hoch, ist unser Wohlstand weg. Warum behandeln wir dann Menschen mit ausländischem Pass oft, als würden wir sie nicht brauchen? Und welche Verantwortung haben wir für die Menschen, die für uns arbeiten?</desc>
+  </programme>
+  <programme start="20261228221000 +0100" stop="20261228223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261229200000 +0100" stop="20261229202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261229202000 +0100" stop="20261229204957 +0100" channel="Rai Südtirol">
+    <title>Kleine Züge, große Begeisterung</title>
+    <sub-title/>
+    <desc>Auf Südtirols Dachböden, in Garagen und Kellern liegt eine geheime Welt verborgen: Mit kleinen Zügen erfüllen sich Modelleisenbahner große Träume. 
+
+Anspruchsvolle Bergstrecken, unterirdische Bahnhöfe und die Lieblingslok aus Kindertagen - Im Maßstab 1 zu 87 haben sich die Pensionisten Georg Telser, Walter Alber, Heinz Demar und Uwe Ritter eine eigene kleine Miniaturlandschaft erschaffen und geben auf der H0 Spur ordentlich Gas.</desc>
+  </programme>
+  <programme start="20261229221000 +0100" stop="20261229223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261230202000 +0100" stop="20261230203700 +0100" channel="Rai Südtirol">
+    <title>50 Jahre BOclassic</title>
+    <sub-title/>
+    <desc>Seit 1975 findet in der Landeshauptstadt alljährlich der Silvesterlauf statt. Wir lassen diese international besetzten Läufe Revue passieren.  
+
+Was vor 50 Jahren als visionäre Idee von einigen Mitgliedern des Läuferclub Bozen begann, ist heute einer der renommiertesten Straßenläufe Europas. Seit einem halben Jahrhundert verwandelt der BOclassic Südtirol die Bozner Altstadt jedes Jahr am 31. Dezember in eine einzigartige Bühne für den Laufsport. Internationale Weltklasse-Athlet:innen, motivierte Hobbyläufer:innen , viele Freiwillige und natürlich die begeisterten Zuschauer - sie alle tragen zum Erfolg dieser beliebten Laufveranstaltung bei. Wir erleben in einer filmischen Zeitreise, wie sich dieser Lauf weiterentwickelt hat.</desc>
+  </programme>
+  <programme start="20261230203700 +0100" stop="20261230205000 +0100" channel="Rai Südtirol">
+    <title>Bergwelt Spuren</title>
+    <sub-title>Lawinenkommissionen</sub-title>
+    <desc>Nach starken Schneefällen sind nicht nur Tourengeher in Gefahr, sondern auch Straßen, Siedlungen und Pisten. Dann ist der Einsatz von Zivilschutz und lokalen Lawinenkommissionen gefragt. Wir erleben, wie sie dabei vorgehen.</desc>
+  </programme>
+  <programme start="20261230221000 +0100" stop="20261230223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261231114500 +0100" stop="20261231140000 +0100" channel="Rai Südtirol">
+    <title>Liveübertragung Silvesterlauf 2026</title>
+    <sub-title/>
+    <desc>Bozen beendet das Jahr wieder im Laufschritt: Neben den Freizeit- und Amateurläufen gibt es auch die Eliterennen mit internationalen Top-Athleten. Sie werden schon seit Jahren von Rai Südtirol live übertragen. Auch heuer senden wir live vom Bozner Waltherplatz, um die Stimmung vom &quot;größten Wohnzimmer&quot; Südtirols in die Wohnzimmer der Südtiroler:innen zu bringen.</desc>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20261231202000 +0100" stop="20261231202853 +0100" channel="Rai Südtirol">
+    <title>Net amol gwisst</title>
+    <sub-title>Der letzte Brunecker Nachtwächter</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20261231202900 +0100" stop="20261231204900 +0100" channel="Rai Südtirol">
+    <title>Die Silvesteransprache des Staatspräsidenten</title>
+    <sub-title>Simultan-Übersetzung: Alberto Clo</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20261231221000 +0100" stop="20261231223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270101180000 +0100" stop="20270101181700 +0100" channel="Rai Südtirol">
+    <title>50 Jahre BOclassic</title>
+    <sub-title/>
+    <desc>Seit 1975 findet in der Landeshauptstadt alljährlich der Silvesterlauf statt. Wir lassen diese international besetzten Läufe Revue passieren.  
+Was vor 50 Jahren als visionäre Idee von einigen Mitgliedern des Läuferclub Bozen begann, ist heute einer der renommiertesten Straßenläufe Europas. Seit einem halben Jahrhundert verwandelt der BOclassic Südtirol die Bozner Altstadt jedes Jahr am 31. Dezember in eine einzigartige Bühne für den Laufsport. Internationale Weltklasse-Athlet:innen, motivierte Hobbyläufer:innen , viele Freiwillige und natürlich die begeisterten Zuschauer - sie alle tragen zum Erfolg dieser beliebten Laufveranstaltung bei. Wir erleben in einer filmischen Zeitreise, wie sich dieser Lauf weiterentwickelt hat.</desc>
+  </programme>
+  <programme start="20270101181700 +0100" stop="20270101185744 +0100" channel="Rai Südtirol">
+    <title>Südtirol 2040</title>
+    <sub-title/>
+    <desc>Südtirol steht vor großen Weichenstellungen: In den kommenden Jahren fehlen 15.000 Arbeitskräfte. Die Bürokratie wächst. Wohnungen werden unbezahlbar. Die künstliche Intelligenz, neue Berufsbilder und der Wandel der Arbeitswelt, aber auch die Frage nach Vereinbarkeit von Familie und Beruf zählen zu den Schlüsselfragen der Zukunft. 
+Wie bleibt Südtirol lebenswert - wirtschaftlich, sozial, menschlich? Eine Doku von Markus Frings und Audrey Schwarz.</desc>
+  </programme>
+  <programme start="20270101200000 +0100" stop="20270101202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270101202000 +0100" stop="20270101212300 +0100" channel="Rai Südtirol">
+    <title>Emma Hellenstainer</title>
+    <sub-title>Eine Frau im rauen Tirol</sub-title>
+    <desc>Doch wie hat es die junge Frau dann geschafft, zur berühmtesten aller Wirtinnen zu werden und im Laufe der Jahre Menschen aus der ganzen Welt ins kleine Niederdorf bringen?  
+
+&quot;Niemals lächeln&quot;, hatte ihr ihre Mutter auf den Weg mitgegeben, als diese die erst 24-jährige 
+Emerenzia Hausbacher im Jahr 1842 ins weit entfernte Toblach im Südtiroler Pustertal schickte, um dort eine Brauerei samt Stallungen, Mägden und Knechten zu führen. 
+Wie kam es dazu, dass ein Brief aus Amerika mit der bloßen Adressierung &quot;Frau Emma, Europa-Tyrol&quot; tatsächlich auch bei ihr ankam? Und wie war es, als Kaiser Franz Josef I. ihr persönlich das Österreichische Verdienstkreuz mit den Worten überreichte: &quot;Also Sie sind die weltbekannte Frau Emma? Ich freue mich, Sie persönlich kennen zu lernen in Ihrem hohen Alter und bei der Ihnen noch gegönnten Rüstigkeit zur Arbeit. Mit der wohlverdienten Auszeichnung wünsche ich Ihnen noch viele Jahre des Wohlergehens!&quot; Wer war diese Emma Hellenstainer? Ein Film von Wolfgang Moser.</desc>
+  </programme>
+  <programme start="20270101212300 +0100" stop="20270101215333 +0100" channel="Rai Südtirol">
+    <title>Esther Mitterstieler</title>
+    <sub-title>Von Südtirol an die Spitze des ORF Tirol</sub-title>
+    <desc>Was treibt sie an, wie führt sie ihre Mitarbeiter:innen  und welche Bedeutung hat der Journalismus für sie in einer sich wandelnden Medienwelt? Ein Porträt von Audrey Schwarz. 
+Sie ist die erste Frau und die erste Südtirolerin an der Spitze des ORF-Landesstudios Tirol: Esther Mitterstieler. Seit 2022 leitet die erfahrene Journalistin den öffentlich-rechtlichen Sender in Innsbruck. Ihr Weg dorthin führt durch namhafte Zeitungsredaktionen, Fernsehstudios und Chefredaktionen. Eine Karriere, geprägt von journalistischer Leidenschaft, klaren Überzeugungen und dem Mut, neue Wege zu gehen. Doch wer ist die Frau hinter der erfolgreichen Medienmanagerin? Filmemacherin Audrey Schwarz begleitet Esther Mitterstieler durch ihren beruflichen Alltag in Innsbruck und auf einer Reise zurück zu ihren Südtiroler Wurzeln, nach Völs am Schlern, wo Esther Mitterstieler aufgewachsen ist und bis heute einen wichtigen Rückzugsort findet.</desc>
+  </programme>
+  <programme start="20270101215400 +0100" stop="20270101215945 +0100" channel="Rai Südtirol">
+    <title>Net amol gwisst</title>
+    <sub-title>Die Brunecker Neujahrsentschuldigungskarten</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20270101221000 +0100" stop="20270101223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270102180000 +0100" stop="20270102182930 +0100" channel="Rai Südtirol">
+    <title>Willkommen</title>
+    <sub-title>Sehen.entdecken.genießen</sub-title>
+    <desc>Anna Mair Hölzl erhält Auszeichnung &quot;Pionierin des Jahres 2026&quot;. Gütesiegel für Fisch aus Südtirol. Einheimische Lebensmittel erfolgreich in der Gastronomie einsetzen.  
+Anna Mair Hölzl vom Hotel Hohenwart in Schenna wurde Anfang November von der Vereinigung Südtiroler Gastwirtinnen zur &quot;Pionierin des Jahres 2026&quot; gekürt. Mit 90 Jahren blickt sie auf sieben Jahrzehnte Südtiroler Tourismusgeschichte zurück.  
+Seit Kurzem gibt es für Fisch aus Südtirol ein eigenes Gütesiegel. IDM Südtirol startet mit drei Herstellern. Das Qualitätszeichen regelt Herkunft, Aufzucht, Verarbeitung und Vermarktung. Wir zeigen, was das für Wirt:innen und ihre Gäste bedeutet.  
+Regionale Lebensmittel liegen im Trend. Doch wie können Hotels und Restaurants damit auch wirtschaftlich erfolgreich sein? Ein Beratungsprogramm unterstützt Südtiroler Gastronomiebetriebe dabei, heimische Produkte gezielt einzusetzen.</desc>
+  </programme>
+  <programme start="20270102182900 +0100" stop="20270102185830 +0100" channel="Rai Südtirol">
+    <title>Campus</title>
+    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
+    <desc>Wiederverwertbare Holzbausysteme, digitalisierte Akten zur Option, mögliche Folgen eines Pumpspeicher-Kraftwerks in Ulten auf Wirtschaft und Verkehr, die Erstellung von Wetterprognosen. In dieser Ausgabe besuchen wir das Holzbauunternehmen Rothoblaas, das das Konzept des Design for Disassembly umsetzt. In der Baubranche wird die Frage immer wichtiger - wie können Baumaterialien recycelt und wiederverwendet werden? Das Unternehmen hat nun Bausysteme entwickelt, die wieder verwendet werden können. 
+Ein weiterer Beitrag beschäftigt sich mit der Option 1939. Damals musste sich die Südtiroler Bevölkerung entscheiden - entweder im Land bleiben oder ins Deutsche Reich auswandern. Forschenden der Freien Universität Bozen und der Wirtschaftsuniversität in Wien stehen erstmals sämtliche Optionsakten digitalisiert zur Verfügung, eine willkommene Quelle vertiefender Forschung. 
+In St. Walburg im Ultental plant die Landesenergie-Gesellschaft Alperia gerade ein Pumpspeicher-Kraftwerk. Das soll saubere Energie speichern, sodass man sie später nutzen kann. Die Bauarbeiten würden 5 Jahre dauern. Welche Folgen hat das für die Wirtschaft, für den Tourismus und den Verkehr in der Gegend? Genau diesen Fragen sind Forschende an der Freien Universität Bozen nachgegangen und haben versucht, erste Antworten zu finden. 
+Im Studiogespräch erklärt Michela Munari, Direktorin des Landesamtes für Meteorologie und Lawinenwarnung, wie Wetterprognosen entstehen.</desc>
+  </programme>
+  <programme start="20270102200000 +0100" stop="20270102202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270102202000 +0100" stop="20270102202400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Cyrill Greiter</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270102202400 +0100" stop="20270102205400 +0100" channel="Rai Südtirol">
+    <title>Auf der Suche nach alten Disziplinen - neu bespielt</title>
+    <sub-title/>
+    <desc>Wenn Literatur, Mode und das Bauwesen die gewohnten Pfade verlassen, dann entsteht etwas völlig Neues. Zu Besuch in Ateliers, Schreibstuben und Kellern. 
+
+Karin Duregger besucht junge Künstler:innen in ihren Ateliers, die genau dies auf kreative und nachhaltige Weise tun: Modedesignerin Mirjam Hellrigl schneidert aus alten Kleidern neue Stücke. Mit Architekt Niklas Heiss steigt Karin in alte Kellergewölbe auf der Suche nach alten Fundstücken. Künstlerin und Autorin Sarah Meraner schreibt Artikel für Print- und Onlinemedien - und nebenbei ihre eigene Lyrik und Kurzprosa. Und wenn ihr mal die Worte fehlen, dann drückt sie ihre Gedanken und Gefühle durch Zeichnungen und Malereien aus.</desc>
+  </programme>
+  <programme start="20270102221000 +0100" stop="20270102223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
