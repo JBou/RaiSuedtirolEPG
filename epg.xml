@@ -4,44 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261226180000 +0100" stop="20261226185900 +0100" channel="Rai Südtirol">
-    <title>Kompass</title>
-    <sub-title>Szenen der Kultur</sub-title>
-    <desc>Ein Portrait des Bozner Schauspielers Paolo Tosin, der Brixner Beschwerdechor, über Kindertheater in Südtirol, zu Gast: Martina Oberprantacher von Kunst Meran und Schauspieler Fabian Mair Mitterer. Die Stiftung Südtiroler Sparkasse hat, gemeinsam mit Landesdenkmalamt und Hoteliers- und Gastwirteverband (HGV) zum 19. Mal den &quot;Historischen Gastbetrieb des Jahres in Südtirol&quot; ausgezeichnet. Der Preisträger 2027 ist der Ansitz Heufler in Oberrasen.   
-Der in Bozen geborene Schauspieler Paolo Tosin macht sich nichts daraus, die deutsche Sprache nicht fehlerfrei zu beherrschen, er spielt in deutschsprachigen Theatern genauso wie in italienischsprachigen.  
-Das Kindertheater regt die Fantasie an, es ist vor allem analog. Im Dezember gibt es stets viele Möglichkeiten, Theater für Kinder mit Kindern zu besuchen.  
-In der Reihe &quot;Museen und Sammlungen Südtirols&quot; besuchen wir das Kleine Museum Lana und das Naturmuseum in Bozen.   
-Seit drei Jahren gibt es in Brixen einen sogenannten Beschwerdechor, er thematisiert kleinere und größere Missstände auf musikalische Weise. Es moderiert Alexander Lechner.</desc>
-  </programme>
-  <programme start="20261226200000 +0100" stop="20261226202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261226202000 +0100" stop="20261226202400 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Alfred E. Mair</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261226202400 +0100" stop="20261226205330 +0100" channel="Rai Südtirol">
-    <title>Willkommen</title>
-    <sub-title>Sehen.entdecken.genießen</sub-title>
-    <desc>Anna Mair Hölzl erhält Auszeichnung &quot;Pionierin des Jahres 2026&quot;. Gütesiegel für Fisch aus Südtirol. Einheimische Lebensmittel erfolgreich in der Gastronomie einsetzen.  
-
-Anna Mair Hölzl vom Hotel Hohenwart in Schenna wurde Anfang November von der Vereinigung Südtiroler Gastwirtinnen zur &quot;Pionierin des Jahres 2026&quot; gekürt. Mit 90 Jahren blickt sie auf sieben Jahrzehnte Südtiroler Tourismusgeschichte zurück.  
-Seit Kurzem gibt es für Fisch aus Südtirol ein eigenes Gütesiegel. IDM Südtirol startet mit drei Herstellern. Das Qualitätszeichen regelt Herkunft, Aufzucht, Verarbeitung und Vermarktung. Wir zeigen, was das für Wirt:innen und ihre Gäste bedeutet.  
-Regionale Lebensmittel liegen im Trend. Doch wie können Hotels und Restaurants damit auch wirtschaftlich erfolgreich sein? Ein Beratungsprogramm unterstützt Südtiroler Gastronomiebetriebe dabei, heimische Produkte gezielt einzusetzen.</desc>
-  </programme>
-  <programme start="20261226205400 +0100" stop="20261226212200 +0100" channel="Rai Südtirol">
-    <title>Aktion Sternsingen 2027</title>
-    <sub-title>Bildung für Kinder in Kenia</sub-title>
-    <desc>Matthias und Yannik Mair von der Katholischen Jungschar Südtirols besuchen Kinder in einem Slum in Nairobi, die dringend ein neues Schulgebäude benötigen. Dies ist nur eines von vielen Hilfsprojekten. Jedes Jahr unterstützt die Aktion Sternsingen der Katholischen Jungschar Südtirols über 100 Projekte weltweit, die Kindern Schutz, Bildung und Zukunft ermöglichen. Für die heurige Aktion führt der Weg nach Nairobi, in die Hauptstadt Kenias. Hier hat Sr. Lydia Pardeller aus Deutschnofen vor 30 Jahren inmitten des Slums von Korogocho ein Schulprojekt aufgebaut. Seitdem werden hier täglich über 1000 Kinder betreut. Sie erhalten ein warmes Mittagessen und haben auch die Möglichkeit eine Schule zu besuchen. Nach dem Tod von Sr. Lydia führt ihre Mitschwester Pauline das Projekt gut weiter. Mithilfe vom Land Südtirol und dem Missionsamt unserer Diözese wurden hier schon mehrere Projekte realisiert. Die Schule in der Nähe eines kleinen Baches wurde von den Wassermassen weggerissen und soll nun an einer sicheren Stelle wieder neu aufgebaut werden.</desc>
-  </programme>
-  <programme start="20261226221000 +0100" stop="20261226223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261227200000 +0100" stop="20261227202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau mit Sport</title>
     <sub-title/>
