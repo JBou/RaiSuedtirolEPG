@@ -4,37 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261227200000 +0100" stop="20261227202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau mit Sport</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261227202000 +0100" stop="20261227204930 +0100" channel="Rai Südtirol">
-    <title>Campus</title>
-    <sub-title>Magazin für Forschung und Entwicklung</sub-title>
-    <desc>Wiederverwertbare Holzbausysteme, digitalisierte Akten zur Option, mögliche Folgen eines Pumpspeicher-Kraftwerks in Ulten auf Wirtschaft und Verkehr, die Erstellung von Wetterprognosen. 
-
-In dieser Ausgabe besuchen wir das Holzbauunternehmen Rothoblaas, das das Konzept des Design for Disassembly umsetzt. In der Baubranche wird die Frage immer wichtiger - wie können Baumaterialien recycelt und wiederverwendet werden? Das Unternehmen hat nun Bausysteme entwickelt, die wieder verwendet werden können. 
-Ein weiterer Beitrag beschäftigt sich mit der Option 1939. Damals musste sich die Südtiroler Bevölkerung entscheiden - entweder im Land bleiben oder ins Deutsche Reich auswandern. Forschenden der Freien Universität Bozen und der Wirtschaftsuniversität in Wien stehen erstmals sämtliche Optionsakten digitalisiert zur Verfügung, eine willkommene Quelle vertiefender Forschung. 
-In St. Walburg im Ultental plant die Landesenergie-Gesellschaft Alperia gerade ein Pumpspeicher-Kraftwerk. Das soll saubere Energie speichern, sodass man sie später nutzen kann. Die Bauarbeiten würden 5 Jahre dauern. Welche Folgen hat das für die Wirtschaft, für den Tourismus und den Verkehr in der Gegend? Genau diesen Fragen sind Forschende an der Freien Universität Bozen nachgegangen und haben versucht, erste Antworten zu finden. 
-Im Studiogespräch erklärt Michela Munari, Direktorin des Landesamtes für Meteorologie und Lawinenwarnung, wie Wetterprognosen entstehen.</desc>
-  </programme>
-  <programme start="20261227205000 +0100" stop="20261227205400 +0100" channel="Rai Südtirol">
-    <title>Nachgedacht mit Alfred E. Mair</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261227205400 +0100" stop="20261227213730 +0100" channel="Rai Südtirol">
-    <title>Durch den Lungau</title>
-    <sub-title/>
-    <desc>Der Dokumentarfilm von Alfred Ninaus porträtiert das winterliche Leben von sechs Bergbauernfamilien in Tamsweg, Tweng und Lessach im Südosten des Bundesland Salzburg. Auf über 1.400 Metern führt Martina Brugger mit ihrem 80-jährigen Vater den höchstgelegenen Hof Salzburgs, während Familie Kaml einen 500 Jahre alten Betrieb samt Sägewerk bewirtschaftet und Familie Edler den Hof an die nächste Generation übergibt. 
-Am Lasaberg bei Tamsweg arbeitet der junge Martin Planitzer gemeinsam mit Mutter und Großmutter, und auf dem Tonihof betreibt Familie Schitter Mutterkuhhaltung sowie das traditionelle Backen der Lungauer Krapfen. Abgerundet wird das Bild durch Gertraud Lerchner und Matthias Jesner in Lessach, die einen denkmalgeschützten Hof samt Gasthaus führen und so wie alle porträtierten Familien alte Handwerkskunst und winterliche Traditionen bewahren.</desc>
-  </programme>
-  <programme start="20261227221000 +0100" stop="20261227223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261228180000 +0100" stop="20261228182800 +0100" channel="Rai Südtirol">
     <title>Zipp TV-Kinderfernsehen</title>
     <sub-title>Sternsinger-Aktion 2027</sub-title>
