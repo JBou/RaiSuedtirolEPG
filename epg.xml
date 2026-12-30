@@ -4,23 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261229200000 +0100" stop="20261229202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261229202000 +0100" stop="20261229204957 +0100" channel="Rai Südtirol">
-    <title>Kleine Züge, große Begeisterung</title>
-    <sub-title/>
-    <desc>Auf Südtirols Dachböden, in Garagen und Kellern liegt eine geheime Welt verborgen: Mit kleinen Zügen erfüllen sich Modelleisenbahner große Träume. 
-
-Anspruchsvolle Bergstrecken, unterirdische Bahnhöfe und die Lieblingslok aus Kindertagen - Im Maßstab 1 zu 87 haben sich die Pensionisten Georg Telser, Walter Alber, Heinz Demar und Uwe Ritter eine eigene kleine Miniaturlandschaft erschaffen und geben auf der H0 Spur ordentlich Gas.</desc>
-  </programme>
-  <programme start="20261229221000 +0100" stop="20261229223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261230200000 +0100" stop="20261230202000 +0100" channel="Rai Südtirol">
     <title>Tagesschau</title>
     <sub-title/>
@@ -43,7 +26,7 @@ Was vor 50 Jahren als visionäre Idee von einigen Mitgliedern des Läuferclub Bo
     <sub-title/>
     <desc/>
   </programme>
-  <programme start="20261231114500 +0100" stop="20261231140000 +0100" channel="Rai Südtirol">
+  <programme start="20261231124500 +0100" stop="20261231150000 +0100" channel="Rai Südtirol">
     <title>Liveübertragung Silvesterlauf 2026</title>
     <sub-title/>
     <desc>Bozen beendet das Jahr wieder im Laufschritt: Neben den Freizeit- und Amateurläufen gibt es auch die Eliterennen mit internationalen Top-Athleten. Sie werden schon seit Jahren von Rai Südtirol live übertragen. Auch heuer senden wir live vom Bozner Waltherplatz, um die Stimmung vom &quot;größten Wohnzimmer&quot; Südtirols in die Wohnzimmer der Südtiroler:innen zu bringen.</desc>
