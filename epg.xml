@@ -4,28 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261230200000 +0100" stop="20261230202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261230202000 +0100" stop="20261230203700 +0100" channel="Rai Südtirol">
-    <title>50 Jahre BOclassic</title>
-    <sub-title/>
-    <desc>Seit 1975 findet in der Landeshauptstadt alljährlich der Silvesterlauf statt. Wir lassen diese international besetzten Läufe Revue passieren.  
-
-Was vor 50 Jahren als visionäre Idee von einigen Mitgliedern des Läuferclub Bozen begann, ist heute einer der renommiertesten Straßenläufe Europas. Seit einem halben Jahrhundert verwandelt der BOclassic Südtirol die Bozner Altstadt jedes Jahr am 31. Dezember in eine einzigartige Bühne für den Laufsport. Internationale Weltklasse-Athlet:innen, motivierte Hobbyläufer:innen , viele Freiwillige und natürlich die begeisterten Zuschauer - sie alle tragen zum Erfolg dieser beliebten Laufveranstaltung bei. Wir erleben in einer filmischen Zeitreise, wie sich dieser Lauf weiterentwickelt hat.</desc>
-  </programme>
-  <programme start="20261230203700 +0100" stop="20261230205000 +0100" channel="Rai Südtirol">
-    <title>Bergwelt Spuren</title>
-    <sub-title>Lawinenkommissionen</sub-title>
-    <desc>Nach starken Schneefällen sind nicht nur Tourengeher in Gefahr, sondern auch Straßen, Siedlungen und Pisten. Dann ist der Einsatz von Zivilschutz und lokalen Lawinenkommissionen gefragt. Wir erleben, wie sie dabei vorgehen.</desc>
-  </programme>
-  <programme start="20261230221000 +0100" stop="20261230223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20261231124500 +0100" stop="20261231150000 +0100" channel="Rai Südtirol">
     <title>Liveübertragung Silvesterlauf 2026</title>
     <sub-title/>
@@ -150,6 +128,159 @@ Heute koordiniert die Soziologin und Sozialpädagogin die Fachstelle Familie im 
     <desc/>
   </programme>
   <programme start="20270103221000 +0100" stop="20270103223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270104180000 +0100" stop="20270104182902 +0100" channel="Rai Südtirol">
+    <title>Schach Max</title>
+    <sub-title>...als Pilot</sub-title>
+    <desc>Über den Wolken mag die Challenge wohl grenzenlos sein... In der neuesten Folge hebt Host Max von Milland ordentlich ab: Er muss sich als Pilot beweisen! 
+
+Dabei wagt Max den Blick hinter die Kulissen der Fliegerei, lernt das Flugzeug bis ins kleinste Detail kennen und kommt dem Flugpersonal ganz nah. Neben spannenden Einblicken in die Luftfahrt erfährt er auch, warum ausgerechnet Handschellen an Bord eines Flugzeugs keinesfalls fehlen dürfen... 
+Ob Max von Milland die steile Challenge im Cockpit meistert oder am Ende eine völlig neue Art der Flugangst entwickelt? Sie erfahren es in der nächsten Folge von Schach Max.</desc>
+  </programme>
+  <programme start="20270104182900 +0100" stop="20270104185750 +0100" channel="Rai Südtirol">
+    <title>Kälte und ihre Wirkung - Wie wirkt Kälte?</title>
+    <sub-title>Gefahr und Chance</sub-title>
+    <desc>Die Temperaturen fallen, was in der Regel den Körper belastet. Kälte ist ähnlich gefährlich wie Hitze. Herzpatienten, Rheumatiker und Asthmatiker leiden besonders darunter. 
+Der Leiter der Rheumatologie in Bruneck, Christian Dejaco, hat zurzeit häufig mit einer speziellen Krankheit zu tun, bei der die Fingerdurchblutung abnimmt, was sehr schmerzhaft sein kann. Der Sportmediziner Alex Mitterhofer warnt Ungeübte, Sport in der Kälte zu betreiben, denn für den Körper ist Kälte eine enorme Herausforderung. 
+Trotzdem ist es heilsam, sich im Winter im Freien zu bewegen und den Körper - mit Bedacht - an die niedrigen Temperaturen zu gewöhnen. Wie man lernt, mit Kälte umzugehen, zeigt Kneipp-Spezialistin Anna Lerchner. Und für Geübte ist die Kältekammer mit immerhin minus 110 Grad eine frostige Herausforderung, um das eigene das Immunsystem anzukurbeln. 
+Die Youtuberin und Buchautorin Silvi Gasser empfiehlt Speisen für kalte Tage. Ein Film von Ulli Velano.</desc>
+  </programme>
+  <programme start="20270104200000 +0100" stop="20270104202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270104202000 +0100" stop="20270104210742 +0100" channel="Rai Südtirol">
+    <title>Dozumol</title>
+    <sub-title>Erinnerungen, die bleiben</sub-title>
+    <desc>Berührende Erzählungen von Zeitzeugen aus Prad und Stilfs. Sie berichten von Faschismus, Option und Krieg, aber auch vom Aufbruch in den Nachkriegsjahren. 
+
+Aus ihren persönlichen Geschichten formt Regisseur Hansjörg Stecher ein lebendiges Bild der Vergangenheit, die im oberen Vinschgau verwurzelt ist und doch weit darüber hinausweist.
+Es sind Geschichten über häusliche Gewalt, über Außenseiter, über Armut und ersten Wohlstand durch Zimmervermietung - viele Erinnerungen sitzen tief und werden hier zum ersten Mal erzählt - und so vor dem Vergessen bewahrt.</desc>
+  </programme>
+  <programme start="20270104210800 +0100" stop="20270104215720 +0100" channel="Rai Südtirol">
+    <title>Filmland  Südtirol</title>
+    <sub-title/>
+    <desc>Wer Filmemacher:innen bei ihrer Arbeit über die Schulter schaut und einen Blick hinter die Kulissen einer Filmproduktion wirft, versteht, was tatsächlich alles hinter dem kleinen Wort &quot;Action!&quot; steckt. 
+Südtirol hat sich in den vergangenen zwei Jahrzehnten einen festen Platz in der Filmwelt erarbeitet. Nicht zuletzt durch die Filmförderung des Landes konnten sich qualifizierte Filmschaffende in Südtirol etablieren. Gleichzeitig ist eine neue Generation professionell ausgebildeter Filmschaffender herangewachsen, die heute die Möglichkeit hat, in ihrer Heimat ihrer Leidenschaft und ihrem Beruf nachzugehen. 
+Im ersten Teil unserer Reise hinter die Kulissen beschäftigen wir uns zunächst mit der 
+Filmfinanzierung. Anschließend begleiten wir die Produktions- und Regieassistentin Katharina Kammerer an ein Filmset. Dort zeigt sie uns die wichtigsten Bereiche der Base und des Sets und stellt bei einem Rundgang verschiedene Berufe vor: vom Set Runner über den Base Manager und den Set-Aufnahmeleiter bis hin zum Produktionsfahrer. 
+Lisa Maria Kerschbaumer gibt uns Einblicke in die Arbeit einer Drehbuchautorin. Mit Valeria Errighi lernen wir die Aufgaben eines Location Scouts und einer Motivaufnahmeleiterin kennen. 
+Sieglinde Michaeler und Gudrun Pichler erzählen von ihrer Arbeit in Kostüm und Maske, während Sarah Pergher und Sebastian Martin uns in die Welt des Szenenbilds mitnehmen.</desc>
+  </programme>
+  <programme start="20270104221000 +0100" stop="20270104223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270105200000 +0100" stop="20270105202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270105202000 +0100" stop="20270105205111 +0100" channel="Rai Südtirol">
+    <title>Reimmichls Volkskalender</title>
+    <sub-title>Wie aus dem Alltag ein Jahrbuch wurde</sub-title>
+    <desc>Seit über 100 Jahren erscheint dieses Haus- und Familienjahrbuch mit unterhaltsamen Erzählungen, Bildern und Fotos von früher und heute.  
+
+Gegründet wurde der Reimmichl-Kalender von Sebastian Rieger, der 1867 in St. Veit im Defereggental geboren wurde und das Vinzentinum und das Priesterseminar in Brixen besuchte. 
+Er schrieb Geschichten nieder, die ihm der Sextner Schuster Michl Rogger erzählte. Von diesem hat er auch den Übernamen Reim-Michl erhalten, den Sebastian Rieger fortan als Pseudonym verwendete. 
+Die Breitenwirkung des Kalenders war enorm, er erreichte bald alle deutschsprachigen Gebiete in Europa und Übersee. In düsteren Zeiten war der Kalender das einzig deutschsprachige Medium, das Südtiroler Familien zu Hause hatten. 
+Er gilt als Haus- und Familienjahrbuch mit unterhaltenden und anspruchsvollen Erzählungen, Bildern und Fotos von früher und heute. Man findet Bauernregeln, lebendiges Brauchtum und amüsante Geschichten.  
+Ein Film von Astrid Kofler und Helmut Lechthaler.</desc>
+  </programme>
+  <programme start="20270105221000 +0100" stop="20270105223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270106200000 +0100" stop="20270106202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270106202000 +0100" stop="20270106204930 +0100" channel="Rai Südtirol">
+    <title>Drei Religionen - ein Gott</title>
+    <sub-title/>
+    <desc>Wer wären die Heiligen Drei Könige heute? Vielleicht ein Christ, ein Muslim und ein Jude? Drei Menschen, drei Religionen, unterschiedliche Traditionen - und eine gemeinsame Sehnsucht nach Frieden.
+
+Zum Dreikönigstag öffnet Filmemacherin Ulli Velano die Türen zu drei Glaubensgemeinschaften. Sie gibt Einblicke in Traditionen und zeigt auf, wie vielfältig Glaube in unserem Land gelebt wird.
+Der katholische Familienseelsorger Toni Fiung, der gläubige Muslim Cheema und Günther Lieder, ehemaliger Präsident der Israelitischen Kultusgemeinde für Tirol und Vorarlberg, treffen sich zum Gespräch. Was verbindet sie? Was unterscheidet sie? Und warum ist es manchmal so schwierig, einander zu akzeptieren?
+In einer Zeit, in der religiöse Unterschiede immer wieder Anlass für Konflikte sind, setzt dieser Film bewusst ein Zeichen für Begegnung, Toleranz und ein friedliches Miteinander.
+Vielleicht liegt die größte Gemeinsamkeit gerade darin, dass wir einander das Recht zugestehen, unterschiedlich zu glauben.</desc>
+  </programme>
+  <programme start="20270106221000 +0100" stop="20270106223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270107200000 +0100" stop="20270107202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270107202000 +0100" stop="20270107202930 +0100" channel="Rai Südtirol">
+    <title>Drehmomente</title>
+    <sub-title>Natursteine aus Pfitsch</sub-title>
+    <desc>Kristall- und Silberquarzit gehören zu den weltweit härtesten Natursteinen. In Pfitsch werden sie auch heute noch abgebaut. Vor allem der Silberquarzit ist weltweit gefragt. 
+
+ Sie entstanden vor 250 Millionen Jahren auch im heutigen Südtirol. Noch heute werden sie abgebaut und zwar in Pfitsch und als Serpentin und Grünschiefer in Pfunders. 
+Der Unternehmer Dieter Grünig erschloss die wertvollen Gesteinsvorkommen und schuf damit zahlreiche Arbeitsplätze. Spektakuläre technische Anlagen, darunter eine 1.750 Meter lange Materialseilbahn, ermöglichten den Abtransport der schweren Steinblöcke aus den Bergen. Die Geschichte dieser Natursteine erzählt von unternehmerischem Pioniergeist, harter Arbeit und technischem Fortschritt.</desc>
+  </programme>
+  <programme start="20270107203000 +0100" stop="20270107204820 +0100" channel="Rai Südtirol">
+    <title>Bergwelt Spuren</title>
+    <sub-title>Naturbahnrodler Kurt Brugger</sub-title>
+    <desc>Der ehemalige Olympiasieger im Doppelsitzer Kurt Brugger erzählt, wie er seine beiden Berufe als Rodeltrainer und Bergführer unter einen Hut bringt.</desc>
+  </programme>
+  <programme start="20270107221000 +0100" stop="20270107223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270108175900 +0100" stop="20270108182909 +0100" channel="Rai Südtirol">
+    <title>Privat</title>
+    <sub-title>Christa Ladurner</sub-title>
+    <desc>Seit vielen Jahren beschäftigt sich die Soziologin und Sozialpädagogin mit der Frage, was Kinder stärkt und welche Unterstützung Familien brauchen.  
+Christa Ladurner ist in Meran geboren. Nach einem Praktikum in der Drogentherapie beginnt sie mit Anfang zwanzig bei La Strada zu arbeiten. Schon damals begegnet sie Familien in schwierigen Lebenssituationen.  
+Heute koordiniert die Soziologin und Sozialpädagogin die Fachstelle Familie im Forum Prävention und ist Sprecherin der Allianz für Familie. In der Sendung &quot;Privat&quot; spricht sie mit Markus Frings über ihre ersten Berufsjahre, ihren weiteren Weg und darüber, wie die Arbeit mit Familien ihr eigenes Leben geprägt hat.</desc>
+  </programme>
+  <programme start="20270108182900 +0100" stop="20270108185830 +0100" channel="Rai Südtirol">
+    <title>Drei Religionen - ein Gott</title>
+    <sub-title/>
+    <desc>Wer wären die Heiligen Drei Könige heute? Vielleicht ein Christ, ein Muslim und ein Jude? Drei Menschen, drei Religionen, unterschiedliche Traditionen - und eine gemeinsame Sehnsucht nach Frieden.
+Zum Dreikönigstag öffnet Filmemacherin Ulli Velano die Türen zu drei Glaubensgemeinschaften. Sie gibt Einblicke in Traditionen und zeigt auf, wie vielfältig Glaube in unserem Land gelebt wird.
+Der katholische Familienseelsorger Toni Fiung, der gläubige Muslim Cheema und Günther Lieder, ehemaliger Präsident der Israelitischen Kultusgemeinde für Tirol und Vorarlberg, treffen sich zum Gespräch. Was verbindet sie? Was unterscheidet sie? Und warum ist es manchmal so schwierig, einander zu akzeptieren?
+In einer Zeit, in der religiöse Unterschiede immer wieder Anlass für Konflikte sind, setzt dieser Film bewusst ein Zeichen für Begegnung, Toleranz und ein friedliches Miteinander.
+Vielleicht liegt die größte Gemeinsamkeit gerade darin, dass wir einander das Recht zugestehen, unterschiedlich zu glauben.</desc>
+  </programme>
+  <programme start="20270108200000 +0100" stop="20270108202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270108202000 +0100" stop="20270108210330 +0100" channel="Rai Südtirol">
+    <title>Der Helm im Hochpustertal</title>
+    <sub-title>Ein Berg - eine Vision</sub-title>
+    <desc>Das Helmgebiet ist ein bedeutender Wirtschaftsfaktor im Hochpustertal und bietet vielen Einheimischen sichere Arbeitsplätze. Angefangen hatte alles mit dem ersten Lift in den 1970er Jahren. 
+
+Besonders die Zeit nach dem Zweiten Weltkrieg war für die Bevölkerung von Vierschach, Innichen und Sexten, nahe der Grenze zu Osttirol, von großen Herausforderungen geprägt. Dank des starken Zusammenhalts und der tatkräftigen Unterstützung der Bauern aus den umliegenden Dörfern konnten schwierige Zeiten gemeinsam bewältigt werden.  
+Ein Film von Hubert und Matthias Schönegger.</desc>
+  </programme>
+  <programme start="20270108210400 +0100" stop="20270108215258 +0100" channel="Rai Südtirol">
+    <title>Regen, Sturm und Schnee</title>
+    <sub-title>Die große Bedeutung der Wettervorhersage</sub-title>
+    <desc>Das Wetter in all seinen unterschiedlichen Ausprägungen ist untrennbar mit dem Alltag eines 
+jeden Menschen verbunden, bestimmt oftmals sogar das Wohl- oder Unwohlbefinden. Da das Wetter enorm viele Lebens- und Arbeitsbereiche betrifft, sind möglichst genaue Vorhersagen von großer Bedeutung. Und auch in puncto Klimawandel werden sie immer wichtiger, denn es lässt sich eine Zunahme von Extremwetterereignissen feststellen. Die Filmemacher Claudia Bosch und Hans Peter Karbon begleiten in ihrer Dokumentation nicht nur Meteorolog:innen bei ihrer Tätigkeit, sondern auch Personen, die auf verschiedenste Art und Weise mit dem Thema Wetter zu tun haben: vom Hüttenwirt über die Berufsfeuerwehr bis zum Weinbauern.</desc>
+  </programme>
+  <programme start="20270108215200 +0100" stop="20270108215837 +0100" channel="Rai Südtirol">
+    <title>Net amol gwisst - Einmal nach oben</title>
+    <sub-title>Ein historischer Aufzug im Herzen von Meran</sub-title>
+    <desc/>
+  </programme>
+  <programme start="20270108221000 +0100" stop="20270108223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
