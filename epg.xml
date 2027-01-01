@@ -4,31 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20261231124500 +0100" stop="20261231150000 +0100" channel="Rai Südtirol">
-    <title>Liveübertragung Silvesterlauf 2026</title>
-    <sub-title/>
-    <desc>Bozen beendet das Jahr wieder im Laufschritt: Neben den Freizeit- und Amateurläufen gibt es auch die Eliterennen mit internationalen Top-Athleten. Sie werden schon seit Jahren von Rai Südtirol live übertragen. Auch heuer senden wir live vom Bozner Waltherplatz, um die Stimmung vom &quot;größten Wohnzimmer&quot; Südtirols in die Wohnzimmer der Südtiroler:innen zu bringen.</desc>
-  </programme>
-  <programme start="20261231200000 +0100" stop="20261231202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20261231202000 +0100" stop="20261231202853 +0100" channel="Rai Südtirol">
-    <title>Net amol gwisst</title>
-    <sub-title>Der letzte Brunecker Nachtwächter</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20261231202900 +0100" stop="20261231204900 +0100" channel="Rai Südtirol">
-    <title>Die Silvesteransprache des Staatspräsidenten</title>
-    <sub-title>Simultan-Übersetzung: Alberto Clo</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20261231221000 +0100" stop="20261231223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20270101180000 +0100" stop="20270101181700 +0100" channel="Rai Südtirol">
     <title>50 Jahre BOclassic</title>
     <sub-title/>
@@ -281,6 +256,40 @@ jeden Menschen verbunden, bestimmt oftmals sogar das Wohl- oder Unwohlbefinden. 
     <desc/>
   </programme>
   <programme start="20270108221000 +0100" stop="20270108223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270109180000 +0100" stop="20270109184451 +0100" channel="Rai Südtirol">
+    <title>Trisomie 21</title>
+    <sub-title/>
+    <desc>Trisomie 21, auch bekannt als Down-Syndrom, ist eine genetische Störung, die durch das Vorhandensein eines zusätzlichen Chromosoms 21 verursacht wird. Diese Bedingung kann zu körperlichen und geistigen Entwicklungsstörungen führen. In Südtirol gibt es spezielle Initiativen und Organisationen, die sich auf die Unterstützung von Menschen mit Trisomie 21 und deren Familien konzentrieren.  
+Filmemacherin Ulli Velano gibt einen Überblick über die Situation von Menschen mit Trisomie 21 in Südtirol und die Herausforderungen, die ihnen täglich begegnen.</desc>
+  </programme>
+  <programme start="20270109184400 +0100" stop="20270109185802 +0100" channel="Rai Südtirol">
+    <title>Grüne Begleiter</title>
+    <sub-title>Die Tanne</sub-title>
+    <desc>In den heimischen Wäldern zählt die Tanne zu den seltensten Nadelbäumen. Doch mit ihren tiefen Pfahlwurzeln ist sie von großer Bedeutung für die Bodenstabilität im Wald. In ihrer Jugend ist sie besonders gefährdet, da ihre saftigen Triebe häufig von Rehen verbissen werden. Als Schattenbaum wächst sie zwar langsam heran, wird jedoch später sehr robust und langlebig, mit witterungsbeständigem Holz. Am wichtigsten ist die kulturelle Bedeutung der Tanne: Als Symbol von Beständigkeit und Treue und als strahlend geschmückter Christbaum bringt sie Licht in die dunkle Winterzeit.</desc>
+  </programme>
+  <programme start="20270109200000 +0100" stop="20270109202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270109202000 +0100" stop="20270109202400 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Sr. Gudrun Leitgeb</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270109202400 +0100" stop="20270109212300 +0100" channel="Rai Südtirol">
+    <title>75 Jahre Südtiroler Theaterverband</title>
+    <sub-title/>
+    <desc>Wohl nirgends weltweit gibt es derart viele Theatervereine auf so engem Raum wie in Südtirol. Über die Jahre hin erfand es sich immer wieder neu. Ein Rückblick. 
+
+Das Laienspiel entspringt einer uralten Tradition. Im Faschismus verboten, erblühte es nach dem 2. Weltkrieg aus dem Bedürfnis, die Muttersprache und das Volksbewusstsein zu stärken. 
+Das Laienspiel ist heute zunehmend professionell, im Dachverband vereint sind derzeit 216 Volks- und Heimatbühnen, Städtetheater, soziales und inklusives Theater, Kinder-, Jugend- und Seniorentheater. Astrid Kofler und Helmut Lechthaler schrieben zum Jubiläums-Anlass eine Liebeserklärung an das heimische Theater.</desc>
+  </programme>
+  <programme start="20270109221000 +0100" stop="20270109223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
