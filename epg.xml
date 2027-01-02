@@ -4,48 +4,6 @@
     <display-name lang="de">Rai Südtirol</display-name>
     <icon src="https://i.imgur.com/GSsMRxE.png"/>
   </channel>
-  <programme start="20270101180000 +0100" stop="20270101181700 +0100" channel="Rai Südtirol">
-    <title>50 Jahre BOclassic</title>
-    <sub-title/>
-    <desc>Seit 1975 findet in der Landeshauptstadt alljährlich der Silvesterlauf statt. Wir lassen diese international besetzten Läufe Revue passieren.  
-Was vor 50 Jahren als visionäre Idee von einigen Mitgliedern des Läuferclub Bozen begann, ist heute einer der renommiertesten Straßenläufe Europas. Seit einem halben Jahrhundert verwandelt der BOclassic Südtirol die Bozner Altstadt jedes Jahr am 31. Dezember in eine einzigartige Bühne für den Laufsport. Internationale Weltklasse-Athlet:innen, motivierte Hobbyläufer:innen , viele Freiwillige und natürlich die begeisterten Zuschauer - sie alle tragen zum Erfolg dieser beliebten Laufveranstaltung bei. Wir erleben in einer filmischen Zeitreise, wie sich dieser Lauf weiterentwickelt hat.</desc>
-  </programme>
-  <programme start="20270101181700 +0100" stop="20270101185744 +0100" channel="Rai Südtirol">
-    <title>Südtirol 2040</title>
-    <sub-title/>
-    <desc>Südtirol steht vor großen Weichenstellungen: In den kommenden Jahren fehlen 15.000 Arbeitskräfte. Die Bürokratie wächst. Wohnungen werden unbezahlbar. Die künstliche Intelligenz, neue Berufsbilder und der Wandel der Arbeitswelt, aber auch die Frage nach Vereinbarkeit von Familie und Beruf zählen zu den Schlüsselfragen der Zukunft. 
-Wie bleibt Südtirol lebenswert - wirtschaftlich, sozial, menschlich? Eine Doku von Markus Frings und Audrey Schwarz.</desc>
-  </programme>
-  <programme start="20270101200000 +0100" stop="20270101202000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau</title>
-    <sub-title/>
-    <desc/>
-  </programme>
-  <programme start="20270101202000 +0100" stop="20270101212300 +0100" channel="Rai Südtirol">
-    <title>Emma Hellenstainer</title>
-    <sub-title>Eine Frau im rauen Tirol</sub-title>
-    <desc>Doch wie hat es die junge Frau dann geschafft, zur berühmtesten aller Wirtinnen zu werden und im Laufe der Jahre Menschen aus der ganzen Welt ins kleine Niederdorf bringen?  
-
-&quot;Niemals lächeln&quot;, hatte ihr ihre Mutter auf den Weg mitgegeben, als diese die erst 24-jährige 
-Emerenzia Hausbacher im Jahr 1842 ins weit entfernte Toblach im Südtiroler Pustertal schickte, um dort eine Brauerei samt Stallungen, Mägden und Knechten zu führen. 
-Wie kam es dazu, dass ein Brief aus Amerika mit der bloßen Adressierung &quot;Frau Emma, Europa-Tyrol&quot; tatsächlich auch bei ihr ankam? Und wie war es, als Kaiser Franz Josef I. ihr persönlich das Österreichische Verdienstkreuz mit den Worten überreichte: &quot;Also Sie sind die weltbekannte Frau Emma? Ich freue mich, Sie persönlich kennen zu lernen in Ihrem hohen Alter und bei der Ihnen noch gegönnten Rüstigkeit zur Arbeit. Mit der wohlverdienten Auszeichnung wünsche ich Ihnen noch viele Jahre des Wohlergehens!&quot; Wer war diese Emma Hellenstainer? Ein Film von Wolfgang Moser.</desc>
-  </programme>
-  <programme start="20270101212300 +0100" stop="20270101215333 +0100" channel="Rai Südtirol">
-    <title>Esther Mitterstieler</title>
-    <sub-title>Von Südtirol an die Spitze des ORF Tirol</sub-title>
-    <desc>Was treibt sie an, wie führt sie ihre Mitarbeiter:innen  und welche Bedeutung hat der Journalismus für sie in einer sich wandelnden Medienwelt? Ein Porträt von Audrey Schwarz. 
-Sie ist die erste Frau und die erste Südtirolerin an der Spitze des ORF-Landesstudios Tirol: Esther Mitterstieler. Seit 2022 leitet die erfahrene Journalistin den öffentlich-rechtlichen Sender in Innsbruck. Ihr Weg dorthin führt durch namhafte Zeitungsredaktionen, Fernsehstudios und Chefredaktionen. Eine Karriere, geprägt von journalistischer Leidenschaft, klaren Überzeugungen und dem Mut, neue Wege zu gehen. Doch wer ist die Frau hinter der erfolgreichen Medienmanagerin? Filmemacherin Audrey Schwarz begleitet Esther Mitterstieler durch ihren beruflichen Alltag in Innsbruck und auf einer Reise zurück zu ihren Südtiroler Wurzeln, nach Völs am Schlern, wo Esther Mitterstieler aufgewachsen ist und bis heute einen wichtigen Rückzugsort findet.</desc>
-  </programme>
-  <programme start="20270101215400 +0100" stop="20270101215945 +0100" channel="Rai Südtirol">
-    <title>Net amol gwisst</title>
-    <sub-title>Die Brunecker Neujahrsentschuldigungskarten</sub-title>
-    <desc/>
-  </programme>
-  <programme start="20270101221000 +0100" stop="20270101223000 +0100" channel="Rai Südtirol">
-    <title>Tagesschau 10 nach 10</title>
-    <sub-title/>
-    <desc/>
-  </programme>
   <programme start="20270102180000 +0100" stop="20270102182930 +0100" channel="Rai Südtirol">
     <title>Willkommen</title>
     <sub-title>Sehen.entdecken.genießen</sub-title>
@@ -290,6 +248,28 @@ Das Laienspiel entspringt einer uralten Tradition. Im Faschismus verboten, erbl�
 Das Laienspiel ist heute zunehmend professionell, im Dachverband vereint sind derzeit 216 Volks- und Heimatbühnen, Städtetheater, soziales und inklusives Theater, Kinder-, Jugend- und Seniorentheater. Astrid Kofler und Helmut Lechthaler schrieben zum Jubiläums-Anlass eine Liebeserklärung an das heimische Theater.</desc>
   </programme>
   <programme start="20270109221000 +0100" stop="20270109223000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau 10 nach 10</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270110200000 +0100" stop="20270110202000 +0100" channel="Rai Südtirol">
+    <title>Tagesschau mit Sport</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270110202000 +0100" stop="20270110204902 +0100" channel="Rai Südtirol">
+    <title>Schach Max</title>
+    <sub-title>...als Pilot</sub-title>
+    <desc>Über den Wolken mag die Challenge wohl grenzenlos sein... In der neuesten Folge hebt Host Max von Milland ordentlich ab: Er muss sich als Pilot beweisen! 
+Dabei wagt Max den Blick hinter die Kulissen der Fliegerei, lernt das Flugzeug bis ins kleinste Detail kennen und kommt dem Flugpersonal ganz nah. Neben spannenden Einblicken in die Luftfahrt erfährt er auch, warum ausgerechnet Handschellen an Bord eines Flugzeugs keinesfalls fehlen dürfen...
+Ob Max von Milland die steile Challenge im Cockpit meistert oder am Ende eine völlig neue Art der Flugangst entwickelt? Sie erfahren es in der nächsten Folge von Schach Max.</desc>
+  </programme>
+  <programme start="20270110204900 +0100" stop="20270110205300 +0100" channel="Rai Südtirol">
+    <title>Nachgedacht mit Sr. Gudrun Leitgeb</title>
+    <sub-title/>
+    <desc/>
+  </programme>
+  <programme start="20270110221000 +0100" stop="20270110223000 +0100" channel="Rai Südtirol">
     <title>Tagesschau 10 nach 10</title>
     <sub-title/>
     <desc/>
